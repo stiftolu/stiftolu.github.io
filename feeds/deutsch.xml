@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Adjektive steigern in Klasse 3 – Vergleichsstufen und Gegensätze</title>
-      <link>https://stiftolu.github.io/hefte/N0027/</link>
-      <description>Schnell, schneller, am schnellsten: Beim Steigern von Adjektiven zählen Grundform und Vergleichsstufen, auch mit Umlaut und unregelmäßigen Formen. Ein Kapitel widmet sich den Gegensätzen, auch mit Vorsilbe. Dazu kommen drei Niveaus und Lösungen auf 50 Seiten, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0027-pin1</guid>
-      <pubDate>Thu, 29 Oct 2026 05:30:03 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0027/pin-1.jpg" type="image/jpeg" length="199678" />
-      <media:content url="https://stiftolu.github.io/hefte/N0027/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Sätze erweitern und umstellen: Satzglieder üben in Klasse 3</title>
       <link>https://stiftolu.github.io/hefte/N0038/</link>
       <description>Mit der Umstellprobe zerlegen Drittklässler Sätze in Satzglieder und bauen sie neu zusammen. Danach werden kurze Sätze mit Angaben zu Wer oder was, Wann und Wo länger. Das letzte Kapitel unterscheidet Aussage, Frage und Ausruf. Mit Lösungen inklusive sind die 48 Seiten erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Mon, 30 Nov 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0093/pin-1.jpg" type="image/jpeg" length="198316" />
       <media:content url="https://stiftolu.github.io/hefte/N0093/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Rechtschreibung Klasse 2: Wörter mit Sp und St sicher schreiben</title>
+      <link>https://stiftolu.github.io/hefte/N0086/</link>
+      <description>Am Wortanfang hört man sch, geschrieben wird aber Sp oder St – genau dieser Stolperstein steht im Mittelpunkt. Zweitklässler setzen Buchstaben ein, kreuzen Wörter an und sortieren nach Sp, St und Sch. Stufe 3 geht weiter zu Bleistift und versprechen. Insgesamt 50 Seiten sind erhältlich auf eduki, mit Lösungen und Handreichung. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0086-pin1</guid>
+      <pubDate>Tue, 01 Dec 2026 05:30:05 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0086/pin-1.jpg" type="image/jpeg" length="205597" />
+      <media:content url="https://stiftolu.github.io/hefte/N0086/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
