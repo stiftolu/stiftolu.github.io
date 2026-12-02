@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Sätze erweitern und umstellen: Satzglieder üben in Klasse 3</title>
-      <link>https://stiftolu.github.io/hefte/N0038/</link>
-      <description>Mit der Umstellprobe zerlegen Drittklässler Sätze in Satzglieder und bauen sie neu zusammen. Danach werden kurze Sätze mit Angaben zu Wer oder was, Wann und Wo länger. Das letzte Kapitel unterscheidet Aussage, Frage und Ausruf. Mit Lösungen inklusive sind die 48 Seiten erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0038-pin1</guid>
-      <pubDate>Thu, 29 Oct 2026 05:30:03 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0038/pin-1.jpg" type="image/jpeg" length="209206" />
-      <media:content url="https://stiftolu.github.io/hefte/N0038/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Wörterbuch Klasse 3: Leitwörter nutzen, ordnen und Grundform finden</title>
       <link>https://stiftolu.github.io/hefte/N0039/</link>
       <description>Steht das Wort auf dieser Seite, davor oder danach? Die Leitwörter oben geben die Antwort. Danach üben die Kinder, bis zum dritten Buchstaben zu ordnen, und bilden die Grundform: lief wird zu laufen, Häuser zu Haus. Zusammen sind es 50 Seiten mit drei Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Tue, 01 Dec 2026 05:30:05 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0086/pin-1.jpg" type="image/jpeg" length="205597" />
       <media:content url="https://stiftolu.github.io/hefte/N0086/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Satz des Tages: Sätze ordnen, umstellen, erweitern in Klasse 2</title>
+      <link>https://stiftolu.github.io/hefte/N0056/</link>
+      <description>Wörter ordnen, Satzanfang groß schreiben, Verb an zweiter Stelle lassen: So wächst der Satz des Tages Kapitel für Kapitel. Zum Schluss werden Sätze mit wer, wann und wo länger. Das Ganze umfasst 50 Seiten mit drei Niveaus und Lösungen und ist erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0056-pin1</guid>
+      <pubDate>Wed, 02 Dec 2026 05:30:03 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0056/pin-1.jpg" type="image/jpeg" length="189147" />
+      <media:content url="https://stiftolu.github.io/hefte/N0056/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
