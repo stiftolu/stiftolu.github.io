@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Wörterbuch Klasse 3: Leitwörter nutzen, ordnen und Grundform finden</title>
-      <link>https://stiftolu.github.io/hefte/N0039/</link>
-      <description>Steht das Wort auf dieser Seite, davor oder danach? Die Leitwörter oben geben die Antwort. Danach üben die Kinder, bis zum dritten Buchstaben zu ordnen, und bilden die Grundform: lief wird zu laufen, Häuser zu Haus. Zusammen sind es 50 Seiten mit drei Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0039-pin1</guid>
-      <pubDate>Sun, 08 Nov 2026 05:30:03 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0039/pin-1.jpg" type="image/jpeg" length="184669" />
-      <media:content url="https://stiftolu.github.io/hefte/N0039/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Witze verstehen und erzählen in Klasse 3 – Pointe und Redezeichen</title>
-      <link>https://stiftolu.github.io/hefte/N0488/</link>
-      <description>Warum ist ein Witz lustig? Meist steckt die Pointe darin, dass jemand ein Wort wörtlich nimmt. Drei Kapitel behandeln den Aufbau eines Witzes, Gesagtes und Gemeintes und das Aufschreiben mit Redezeichen. 48 Seiten für Klasse 3, mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0488-pin1</guid>
-      <pubDate>Tue, 10 Nov 2026 05:30:27 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0488/pin-1.jpg" type="image/jpeg" length="235456" />
-      <media:content url="https://stiftolu.github.io/hefte/N0488/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Heute, gestern, damals – Gegenwart und Vergangenheit unterscheiden, Klasse 3</title>
       <link>https://stiftolu.github.io/hefte/N0468/</link>
       <description>Zeitangaben sortieren, Sätze verbessern, Texte lesen: So gliedert sich die Arbeit an Gegenwart und Vergangenheit in drei Kapitel. Wer Lernstände unterscheiden will, nutzt drei Niveaus – mit Hilfe, selbstständig und zum Knobeln. Lösungen zur Selbstkontrolle und eine Handreichung liegen bei, 48 Seiten insgesamt, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Wed, 02 Dec 2026 05:30:03 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0056/pin-1.jpg" type="image/jpeg" length="189147" />
       <media:content url="https://stiftolu.github.io/hefte/N0056/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Das oder dass in Klasse 4: Ersatzprobe, Bindewort und Komma üben</title>
+      <link>https://stiftolu.github.io/hefte/N0088/</link>
+      <description>Ob das ein Begleiter ist, zeigt die Ersatzprobe mit dieses; ob es für ein Nomen steht, die Probe mit welches. Zum Schluss schreiben Viertklässler dass als Bindewort mit Komma nach Verben wie wissen, hoffen und glauben. Enthalten sind drei Niveaus und Lösungen auf 52 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0088-pin1</guid>
+      <pubDate>Thu, 03 Dec 2026 05:30:01 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0088/pin-1.jpg" type="image/jpeg" length="191376" />
+      <media:content url="https://stiftolu.github.io/hefte/N0088/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Selbstlaute und Mitlaute in Klasse 1 finden, einsetzen und sortieren</title>
+      <link>https://stiftolu.github.io/hefte/N0073/</link>
+      <description>Welcher Selbstlaut fehlt im Wort? In Klasse 1 finden Kinder a, e, i, o und u, setzen sie in kurze Wörter ein und sortieren Buchstaben in Selbstlaute und Mitlaute. Bilder und Wortkästen helfen in der ersten Stufe, insgesamt gibt es 3 Niveaus. Die 48 Seiten mit Lösungen und Handreichung sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0073-pin1</guid>
+      <pubDate>Thu, 03 Dec 2026 05:30:02 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0073/pin-1.jpg" type="image/jpeg" length="185322" />
+      <media:content url="https://stiftolu.github.io/hefte/N0073/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

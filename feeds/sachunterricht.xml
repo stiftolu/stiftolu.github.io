@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Klug einkaufen: Preis, Haltbarkeit, Umwelt – Entscheidungen begründen, Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0520/</link>
-      <description>Kaufentscheidungen begründen lernen: Im Sachunterricht der vierten Klasse wird verglichen und abgewogen, bevor etwas im Korb landet. Lösungen und Handreichung gehören zu den 48 Seiten, erhältlich auf eduki im Shop Stiftolu. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0520-pin2</guid>
-      <pubDate>Wed, 11 Nov 2026 05:30:06 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0520/pin-2.jpg" type="image/jpeg" length="187370" />
-      <media:content url="https://stiftolu.github.io/hefte/N0520/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Sachquellen, Bildquellen, Schriftquellen: Quellen unterscheiden in Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0484/</link>
-      <description>Belegt oder erfunden? Diese Unterscheidung steht im Mittelpunkt, wenn Viertklässler im Sachunterricht Quellen befragen. 3 Niveaus, Lösungen und Handreichung gehören zu den 48 Seiten, erhältlich auf eduki im Shop Stiftolu. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0484-pin2</guid>
-      <pubDate>Thu, 12 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0484/pin-2.jpg" type="image/jpeg" length="191018" />
-      <media:content url="https://stiftolu.github.io/hefte/N0484/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Wer kümmert sich um unseren Ort? Gemeinde und Rathaus in Klasse 3</title>
       <link>https://stiftolu.github.io/hefte/N0491/</link>
       <description>Sachunterricht in der dritten Klasse: Wer arbeitet im Rathaus, was leisten öffentliche Einrichtungen, und wo reden Kinder im Ort mit? Auf 48 Seiten in 3 Niveaus finden sich die Antworten samt Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Wed, 02 Dec 2026 05:30:03 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0724/pin-1.jpg" type="image/jpeg" length="219886" />
       <media:content url="https://stiftolu.github.io/hefte/N0724/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Was macht uns zu Menschen? Philosophieren über Mensch, Tier und Roboter, Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0736/</link>
+      <description>Wo liegt der Unterschied zwischen Mensch und Tier, und was würde sich bei einem Roboter ändern? Das Übungsheft für Ethik regt zum Philosophieren an und endet mit dem Kapitel Menschen fragen nach. Dazu kommen drei Niveaus, Lösungen, Handreichung und 48 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0736-pin1</guid>
+      <pubDate>Thu, 03 Dec 2026 05:30:02 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0736/pin-1.jpg" type="image/jpeg" length="192060" />
+      <media:content url="https://stiftolu.github.io/hefte/N0736/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Orff-Instrumente kennen: Xylophon, Glockenspiel, Klanghölzer und Trommel, Klasse 3</title>
+      <link>https://stiftolu.github.io/hefte/N0755/</link>
+      <description>Xylophon, Glockenspiel, Klanghölzer, Rassel und Trommel: Fünf Instrumente werden nach Holz, Metall und Fell sortiert. Dazu kommen Regeln im Umgang mit den Instrumenten und erste Rhythmen. Umfang: 48 Seiten in drei Niveaus mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0755-pin1</guid>
+      <pubDate>Thu, 03 Dec 2026 05:30:02 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0755/pin-1.jpg" type="image/jpeg" length="156199" />
+      <media:content url="https://stiftolu.github.io/hefte/N0755/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
