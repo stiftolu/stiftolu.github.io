@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Heute, gestern, damals – Gegenwart und Vergangenheit unterscheiden, Klasse 3</title>
-      <link>https://stiftolu.github.io/hefte/N0468/</link>
-      <description>Zeitangaben sortieren, Sätze verbessern, Texte lesen: So gliedert sich die Arbeit an Gegenwart und Vergangenheit in drei Kapitel. Wer Lernstände unterscheiden will, nutzt drei Niveaus – mit Hilfe, selbstständig und zum Knobeln. Lösungen zur Selbstkontrolle und eine Handreichung liegen bei, 48 Seiten insgesamt, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0468-pin2</guid>
-      <pubDate>Tue, 10 Nov 2026 05:30:27 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0468/pin-2.jpg" type="image/jpeg" length="229060" />
-      <media:content url="https://stiftolu.github.io/hefte/N0468/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Meinungen sagen, begründen, ausreden lassen – Diskutieren in Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0474/</link>
-      <description>Kann eine Klasse sachlich diskutieren? Hier üben Kinder der vierten Klasse, ihre Meinung zu begründen, auf andere einzugehen und gemeinsam zu einem Ergebnis oder Kompromiss zu kommen. Die Handreichung für Lehrkräfte erklärt den Ablauf, Lösungen zeigen mögliche Antworten. Ein Überblick: 48 Seiten, erhältlich auf eduki im Shop Stiftolu. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0474-pin2</guid>
-      <pubDate>Tue, 10 Nov 2026 05:30:28 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0474/pin-2.jpg" type="image/jpeg" length="217915" />
-      <media:content url="https://stiftolu.github.io/hefte/N0474/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Lernwörterliste anlegen und Merkwörter üben – Rechtschreibung in Klasse 4</title>
       <link>https://stiftolu.github.io/hefte/N0473/</link>
       <description>Rechtschreibung für den Textalltag: Kleine Wörter wie deshalb, zwischen und danach kommen in jedem Aufsatz vor. Dieses Übungsheft für Klasse 4 übt sie in drei Kapiteln – sortieren, Stellen merken, Lernwörterliste führen. Hilfen in der ersten Stufe, ein kurzer Text in der dritten: 3 Niveaus, Lösungen und Beobachtungsbogen sind enthalten. Zusammen sind es 48 Seiten, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Thu, 03 Dec 2026 05:30:02 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0073/pin-1.jpg" type="image/jpeg" length="185322" />
       <media:content url="https://stiftolu.github.io/hefte/N0073/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Zusammengesetzte Nomen bilden und zerlegen: Deutsch Klasse 2</title>
+      <link>https://stiftolu.github.io/hefte/N0074/</link>
+      <description>Aus zwei Wörtern wird eins: Zweitklässler setzen Nomen zusammen, bestimmen den Artikel nach dem letzten Wortteil und schreiben das zweite Nomen klein. Zerlegen langer Wörter und eigene Nomen bilden runden die Kapitel ab. Handreichung, drei Niveaus und Lösungsteil stecken in den 48 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0074-pin1</guid>
+      <pubDate>Fri, 04 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0074/pin-1.jpg" type="image/jpeg" length="234125" />
+      <media:content url="https://stiftolu.github.io/hefte/N0074/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Wortfelder ordnen und Synonyme finden: Übungsheft für Klasse 3 Deutsch</title>
+      <link>https://stiftolu.github.io/hefte/N0075/</link>
+      <description>Schleichen, humpeln, backen oder nähen – blasse Verben wie „gehen“ und „machen“ lassen sich durch treffende Wörter ersetzen. Drei Kapitel führen von den Wortfeldern gehen, sehen und essen über treffende Verben bis zu Synonymen, die Sätze mit Wortwiederholungen verbessern, jeweils in 3 Niveaus. Mit Lösungen und Handreichung erhältlich auf eduki, 54 Seiten stark. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0075-pin1</guid>
+      <pubDate>Fri, 04 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0075/pin-1.jpg" type="image/jpeg" length="197059" />
+      <media:content url="https://stiftolu.github.io/hefte/N0075/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

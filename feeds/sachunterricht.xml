@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Wer kümmert sich um unseren Ort? Gemeinde und Rathaus in Klasse 3</title>
-      <link>https://stiftolu.github.io/hefte/N0491/</link>
-      <description>Sachunterricht in der dritten Klasse: Wer arbeitet im Rathaus, was leisten öffentliche Einrichtungen, und wo reden Kinder im Ort mit? Auf 48 Seiten in 3 Niveaus finden sich die Antworten samt Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0491-pin2</guid>
-      <pubDate>Thu, 12 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0491/pin-2.jpg" type="image/jpeg" length="238511" />
-      <media:content url="https://stiftolu.github.io/hefte/N0491/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Schiffe, Schweben und Salzwasser im Sachunterricht, Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0513/</link>
-      <description>Auftrieb im Sachunterricht der vierten Klasse: Wasser verdrängen, Schweben wie ein U-Boot und warum Salzwasser mehr trägt. Aufgaben, Lösungen und Handreichung füllen 52 Seiten, erhältlich auf eduki im Shop Stiftolu. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0513-pin2</guid>
-      <pubDate>Thu, 12 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0513/pin-2.jpg" type="image/jpeg" length="222193" />
-      <media:content url="https://stiftolu.github.io/hefte/N0513/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Lebensraum Gebirge in Klasse 4: Höhenstufen vom Bergwald bis zum Gipfel</title>
       <link>https://stiftolu.github.io/hefte/N0555/</link>
       <description>Vom Bergwald bis zum Gipfel ändert sich der Lebensraum Stufe für Stufe. Vier Kapitel behandeln Höhenstufen, Tiere der Berge, Pflanzen im Gebirge und den Menschen in den Bergen. Für Klasse 4 gibt es 62 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Thu, 03 Dec 2026 05:30:02 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0755/pin-1.jpg" type="image/jpeg" length="156199" />
       <media:content url="https://stiftolu.github.io/hefte/N0755/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Eichhörnchen im Winter: Sachtexte lesen in Klasse 2 mit Fragen</title>
+      <link>https://stiftolu.github.io/hefte/N0102/</link>
+      <description>Wie versteckt das Eichhörnchen seine Nüsse, und was bedeutet Winterruhe? Kurze Sachtexte beantworten das für Zweitklässler, dazu gibt es Fragen zum Ankreuzen und Sachwörter zum Schreiben. Zusammen mit Lösungen und Handreichung füllt das Leseheft 48 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0102-pin1</guid>
+      <pubDate>Fri, 04 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0102/pin-1.jpg" type="image/jpeg" length="230985" />
+      <media:content url="https://stiftolu.github.io/hefte/N0102/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Wahrheit und Lüge: ehrlich sein und Vertrauen schützen, Ethik Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0746/</link>
+      <description>Wo endet ein Irrtum, wo beginnt eine Lüge? Hier fragen drei Kapitel, was eine Lüge ausmacht, warum Menschen lügen und wie sich die Wahrheit freundlich sagen lässt. So geht es um Ehrlichkeit und darum, Vertrauen zu schützen. Insgesamt 46 Seiten mit drei Niveaus, Lösungen und Handreichung sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0746-pin1</guid>
+      <pubDate>Fri, 04 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0746/pin-1.jpg" type="image/jpeg" length="139429" />
+      <media:content url="https://stiftolu.github.io/hefte/N0746/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
