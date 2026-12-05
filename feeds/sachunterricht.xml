@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Lebensraum Gebirge in Klasse 4: Höhenstufen vom Bergwald bis zum Gipfel</title>
-      <link>https://stiftolu.github.io/hefte/N0555/</link>
-      <description>Vom Bergwald bis zum Gipfel ändert sich der Lebensraum Stufe für Stufe. Vier Kapitel behandeln Höhenstufen, Tiere der Berge, Pflanzen im Gebirge und den Menschen in den Bergen. Für Klasse 4 gibt es 62 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0555-pin1</guid>
-      <pubDate>Fri, 13 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0555/pin-1.jpg" type="image/jpeg" length="142373" />
-      <media:content url="https://stiftolu.github.io/hefte/N0555/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Landschaften als Wörterrätsel: Bach, Düne und Co. in Klasse 2</title>
       <link>https://stiftolu.github.io/hefte/alt-2277664/</link>
       <description>Berg, Tal, Küste und Wüste: Der Wortschatz zu Landschaften wird in fünf Rätselarten geübt, vom Suchsel bis zum Lückenwort. Bach und Düne zählen zu den Wörtern, die die Kinder benennen lernen. Dieses Heft erhältlich auf eduki hat 20 Seiten und drei Stufen. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Fri, 04 Dec 2026 05:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0746/pin-1.jpg" type="image/jpeg" length="139429" />
       <media:content url="https://stiftolu.github.io/hefte/N0746/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Vorbilder und Idole: Echt oder nur Show? Ethik für Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0743/</link>
+      <description>Was macht ein Vorbild aus, und wann ist es nur Show? Die Kapitel gehen den Eigenschaften bewundernswerter Menschen nach und enden bei der Frage, wie man selbst gern wäre. Zusammen ergibt das 48 Seiten in drei Niveaus mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0743-pin1</guid>
+      <pubDate>Sat, 05 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0743/pin-1.jpg" type="image/jpeg" length="189925" />
+      <media:content url="https://stiftolu.github.io/hefte/N0743/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

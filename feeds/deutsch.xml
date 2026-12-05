@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Lernwörterliste anlegen und Merkwörter üben – Rechtschreibung in Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0473/</link>
-      <description>Rechtschreibung für den Textalltag: Kleine Wörter wie deshalb, zwischen und danach kommen in jedem Aufsatz vor. Dieses Übungsheft für Klasse 4 übt sie in drei Kapiteln – sortieren, Stellen merken, Lernwörterliste führen. Hilfen in der ersten Stufe, ein kurzer Text in der dritten: 3 Niveaus, Lösungen und Beobachtungsbogen sind enthalten. Zusammen sind es 48 Seiten, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0473-pin2</guid>
-      <pubDate>Tue, 10 Nov 2026 05:30:29 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0473/pin-2.jpg" type="image/jpeg" length="227152" />
-      <media:content url="https://stiftolu.github.io/hefte/N0473/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Auswendig lernen und vortragen in Klasse 4 – Merktechniken für Verse und Texte</title>
       <link>https://stiftolu.github.io/hefte/N0495/</link>
       <description>Wie merkt man sich einen Vers? Mit Lernschritten und Merktechniken, die Viertklässler in diesem Heft Schritt für Schritt ausprobieren. Am Ende steht ein Vortragsplan für den freien Vortrag. 46 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Fri, 04 Dec 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0075/pin-1.jpg" type="image/jpeg" length="197059" />
       <media:content url="https://stiftolu.github.io/hefte/N0075/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>s-Laute in Klasse 4 – s, ss oder ß mit Verlängern und Selbstlauten üben</title>
+      <link>https://stiftolu.github.io/hefte/N0076/</link>
+      <description>Gras und Gräser, Fuß und Füße: Beim Verlängern prüfen Kinder in Klasse 4, ob ein s summt. Danach folgen ss nach kurzem Selbstlaut und ß nach langem Selbstlaut, in drei Kapiteln mit 3 Niveaus. Lösungen zur Selbstkontrolle stehen auf den 48 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0076-pin1</guid>
+      <pubDate>Sat, 05 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0076/pin-1.jpg" type="image/jpeg" length="206144" />
+      <media:content url="https://stiftolu.github.io/hefte/N0076/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
