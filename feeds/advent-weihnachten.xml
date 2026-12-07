@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Advent und Weihnachten Grundschule</description>
     <language>de-de</language>
     <item>
-      <title>Advent im Unterricht: Paket für Klasse 3 und 4 mit Deutsch, Mathe, Sachunterricht</title>
-      <link>https://stiftolu.github.io/hefte/P0022/</link>
-      <description>Kilometer und Meter umrechnen, Zeitspannen im Advent mit Kalender, Wochen und Tagen und Nadelbäume im Winter unterscheiden: Sieben Themen aus drei Fächern stehen in diesem Paket bereit. Zusammen sind es 356 Seiten für Klasse 3 und 4, dazu kommen Handreichungen und Lösungen. Das Paket ist erhältlich auf eduki, mit drei Niveaus je Thema. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-P0022-pin2</guid>
-      <pubDate>Sat, 28 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/P0022/pin-2.jpg" type="image/jpeg" length="165691" />
-      <media:content url="https://stiftolu.github.io/hefte/P0022/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Winter und Advent im Paket: Wortschatz, Geschichten, Sachunterricht, Klasse 1 und 2</title>
-      <link>https://stiftolu.github.io/hefte/P0023/</link>
-      <description>Geschichten erzählen im Advent, Kleidung und Wetter im Winter, Vögel am Futterhaus: Das Paket spannt den Bogen über DaZ, Deutsch, Mathe und Sachunterricht. Auf 314 Seiten stecken sieben Einzelmaterialien mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-P0023-pin2</guid>
-      <pubDate>Sat, 28 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/P0023/pin-2.jpg" type="image/jpeg" length="308024" />
-      <media:content url="https://stiftolu.github.io/hefte/P0023/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Sternbilder am Winterhimmel: Sachunterricht Klasse 4 im Advent</title>
       <link>https://stiftolu.github.io/hefte/N0652/</link>
       <description>Im Advent wird es früh dunkel, eine gute Zeit für den Blick nach oben. Sterne, Planeten und Mond lernen Kinder zu unterscheiden, dazu Orion, den Großen Wagen und den Polarstern. Eine Himmelsbeobachtung planen sie sicher mit Erwachsenen, nur mit warmer Kleidung und LED-Taschenlampe. Die 46 Seiten enthalten drei Niveaus und Lösungen und sind erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Sun, 06 Dec 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0694/pin-1.jpg" type="image/jpeg" length="151619" />
       <media:content url="https://stiftolu.github.io/hefte/N0694/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Nachtbild malen: Licht und Kontrast in der Winternacht, Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0695/</link>
+      <description>Kalte und warme Farben gegeneinander setzen, den Lichtschein einer Lichtquelle malen und Schnee mit Deckweiß gestalten: Aus Farbplan und Entwurf entsteht ein eigenes Winterbild. Mit drei Niveaus und Musterlösungen auf 48 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0695-pin1</guid>
+      <pubDate>Mon, 07 Dec 2026 05:30:02 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0695/pin-1.jpg" type="image/jpeg" length="171451" />
+      <media:content url="https://stiftolu.github.io/hefte/N0695/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Wetter im Dezember beobachten und ein Wetterprotokoll führen, Klasse 3</title>
+      <link>https://stiftolu.github.io/hefte/N0729/</link>
+      <description>Bewölkung, Niederschlag und Wind erkennen, Temperaturen am Thermometer ablesen und alles in einem Protokoll festhalten: Das Wetter im Dezember steht im Mittelpunkt. Zum Auswerten gehören Tabelle und Säulendiagramm. Auf 50 Seiten, mit drei Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0729-pin1</guid>
+      <pubDate>Mon, 07 Dec 2026 05:30:02 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0729/pin-1.jpg" type="image/jpeg" length="216233" />
+      <media:content url="https://stiftolu.github.io/hefte/N0729/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

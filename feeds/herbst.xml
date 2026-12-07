@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Herbst Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Abschreibtexte Herbst für Klasse 2 – Abschreiben, markieren, Schleichdiktat</title>
-      <link>https://stiftolu.github.io/hefte/N0050/</link>
-      <description>Laub, Igel, Kastanien, Äpfel, Drachen und Zugvögel liefern die Themen der kurzen Abschreibtexte. Kinder lernen feste Schritte: lesen, merken, schreiben, prüfen. Dieses Übungsheft hat 48 Seiten mit drei Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0050-pin1</guid>
-      <pubDate>Wed, 21 Oct 2026 09:31:38 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0050/pin-1.jpg" type="image/jpeg" length="199855" />
-      <media:content url="https://stiftolu.github.io/hefte/N0050/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Herbst und Rechnen bis 100 in Klasse 2: Kastanien, Äpfel und ein Drachenfest</title>
       <link>https://stiftolu.github.io/hefte/N0001/</link>
       <description>Kastanien sammeln, im Apfelgarten pflücken, beim Drachenfest mitrechnen: Die Rechengeschichten stammen alle aus dem Herbst. Dazu kommen Zahlenmauern und der Zahlenstrahl, jeweils mit und ohne Zehnerübergang. Auf 70 Seiten stehen drei Niveaus, Lösungen und eine Handreichung bereit; erhältlich auf eduki im Shop Stiftolu. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Sun, 06 Dec 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0797/pin-1.jpg" type="image/jpeg" length="151835" />
       <media:content url="https://stiftolu.github.io/hefte/N0797/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Drucken ohne Presse: Stempel-, Material- und Schablonendruck, Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0811/</link>
+      <description>Stempel, Schablone, Materialdruck: Wie ein Abdruck entsteht und warum er gespiegelt ist, klärt dieses Übungsheft ganz ohne Druckerpresse. Kinder planen Druckmuster mit Reihung, Wechsel und Drehung und entwerfen eine kleine Druckserie mit zwei Farben. Vorhanden sind 48 Seiten für Klasse 4 in 3 Niveaus mit Lösungen, erhältlich auf eduki. Welche Druckverfahren probieren Ihre Kinder gern aus? #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0811-pin1</guid>
+      <pubDate>Mon, 07 Dec 2026 05:30:02 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0811/pin-1.jpg" type="image/jpeg" length="179953" />
+      <media:content url="https://stiftolu.github.io/hefte/N0811/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
