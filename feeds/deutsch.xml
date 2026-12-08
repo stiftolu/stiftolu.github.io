@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Silben lesen in Klasse 1: klatschen, Bögen setzen, Wörter verbinden</title>
-      <link>https://stiftolu.github.io/hefte/N0045/</link>
-      <description>Klatschen, zählen, Bögen unter die Wörter setzen: So nähern sich Kinder dem Lesen in Silben. Später werden Silben zu Wörtern verbunden, geordnet und ergänzt. Für 1,99 € sind 50 Seiten mit drei Niveaus, Lösungen und Handreichung erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0045-pin1</guid>
-      <pubDate>Sun, 15 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0045/pin-1.jpg" type="image/jpeg" length="182692" />
-      <media:content url="https://stiftolu.github.io/hefte/N0045/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Buchstaben lernen in Klasse 1: Laute hören, nachspuren, schreiben</title>
       <link>https://stiftolu.github.io/hefte/N0049/</link>
       <description>Zuerst den ersten Laut heraushören, dann große und kleine Druckbuchstaben nachspuren und kurze Wörter schreiben: So ist das Übungsheft aufgebaut. Am Ende steht die Frage nach Anlaut, Inlaut und Auslaut. Zum Preis von 1,99 € sind 50 Seiten mit drei Niveaus und Lösungen erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Mon, 07 Dec 2026 05:30:02 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0095/pin-1.jpg" type="image/jpeg" length="214697" />
       <media:content url="https://stiftolu.github.io/hefte/N0095/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Ähnlich klingende Laute üben: b oder p, d oder t, g oder k in Klasse 2</title>
+      <link>https://stiftolu.github.io/hefte/N0080/</link>
+      <description>Drei Buchstabenpaare, drei Kapitel: Kinder sprechen deutlich, setzen Buchstaben ein und sortieren Wörter wie Banane, Pinsel und Tulpe. In Stufe 3 klären sie Wortenden durch Verlängern, etwa Hund – Hunde. Lösungen und Handreichung gehören zu den 50 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0080-pin1</guid>
+      <pubDate>Tue, 08 Dec 2026 05:30:04 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0080/pin-1.jpg" type="image/jpeg" length="183945" />
+      <media:content url="https://stiftolu.github.io/hefte/N0080/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

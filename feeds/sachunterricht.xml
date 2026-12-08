@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Pflanzen: Wörterrätsel zu Blumen, Bäumen und Sträuchern – Klasse 2</title>
-      <link>https://stiftolu.github.io/hefte/alt-2276549/</link>
-      <description>Der Ast ist ein harter Pflanzenteil, die Blüte ein weicher: Solche Merkmale ordnen die Kinder zu und erklären den Unterschied mit eigenen Worten. Dazu gibt es Wörterrätsel mit Wortschlange, Buchstabensalat, Silbenrätsel und Lückenwörtern. Bei Stiftolu erhältlich auf eduki, 20 Seiten mit Lösungen. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-alt-2276549-pin1</guid>
-      <pubDate>Fri, 20 Nov 2026 05:30:06 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/alt-2276549/pin-1.jpg" type="image/jpeg" length="213783" />
-      <media:content url="https://stiftolu.github.io/hefte/alt-2276549/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Gebirge im Sachunterricht: Alpenpflanzen, Gebirgstiere und Regeln für Wanderer Klasse 4</title>
       <link>https://stiftolu.github.io/hefte/N0555/</link>
       <description>Wie schützen sich Edelweiß und Polsterpflanzen gegen Kälte und Wind, und woran sind Murmeltier, Steinbock und Schneehase angepasst? Dazu kommen die Alm und Regeln für Wanderer. Lösungen und eine Handreichung für Lehrkräfte sind Teil der 62 Seiten, erhältlich auf eduki im Shop Stiftolu. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Mon, 07 Dec 2026 05:30:02 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0814/pin-1.jpg" type="image/jpeg" length="197406" />
       <media:content url="https://stiftolu.github.io/hefte/N0814/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Früher und heute: Leben vor 100 Jahren in Sachtexten, Klasse 3</title>
+      <link>https://stiftolu.github.io/hefte/N0106/</link>
+      <description>Eine Dorfschule mit Schiefertafel, ein Waschtag mit Waschbrett, eine Wohnung mit Kohleofen: Davon erzählen die Sachtexte in drei Kapiteln. Zu jedem Text gibt es Fragen zum Ankreuzen und Wörter zum Schreiben. 3 Niveaus, Lösungen und Handreichung sind bei den 48 Seiten dabei, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0106-pin1</guid>
+      <pubDate>Tue, 08 Dec 2026 05:30:03 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0106/pin-1.jpg" type="image/jpeg" length="199563" />
+      <media:content url="https://stiftolu.github.io/hefte/N0106/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

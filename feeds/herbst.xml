@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Herbst Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Herbst und Rechnen bis 100 in Klasse 2: Kastanien, Äpfel und ein Drachenfest</title>
-      <link>https://stiftolu.github.io/hefte/N0001/</link>
-      <description>Kastanien sammeln, im Apfelgarten pflücken, beim Drachenfest mitrechnen: Die Rechengeschichten stammen alle aus dem Herbst. Dazu kommen Zahlenmauern und der Zahlenstrahl, jeweils mit und ohne Zehnerübergang. Auf 70 Seiten stehen drei Niveaus, Lösungen und eine Handreichung bereit; erhältlich auf eduki im Shop Stiftolu. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0001-pin1</guid>
-      <pubDate>Thu, 22 Oct 2026 07:13:36 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0001/pin-1.jpg" type="image/jpeg" length="198991" />
-      <media:content url="https://stiftolu.github.io/hefte/N0001/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Martinsfest Lesen und Schreiben – Übungsheft für Klasse 2</title>
       <link>https://stiftolu.github.io/hefte/N0033/</link>
       <description>Vor dem Laternenumzug lesen, danach Fragen beantworten und eigene Sätze zum Martinsfest schreiben: So ist dieses Übungsheft für Klasse 2 aufgebaut. Nomen mit der, die oder das und die Mehrzahl kommen hinzu. Umfang 46 Seiten mit Lösungen, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Mon, 07 Dec 2026 05:30:02 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0811/pin-1.jpg" type="image/jpeg" length="179953" />
       <media:content url="https://stiftolu.github.io/hefte/N0811/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Bauwerke gestalten in Kunst Klasse 4: Wirkung, Formen und eigener Entwurf</title>
+      <link>https://stiftolu.github.io/hefte/N0832/</link>
+      <description>Von der Frage, ob ein Haus einladend oder streng wirkt, bis zum eigenen Entwurf für einen Zweck: Drei Kapitel führen durch das Gestalten von Bauwerken. Rechteck, Dreieck, Bogen und Kreis werden an erfundenen Gebäuden gefunden, 48 Seiten mit Lösungen und Handreichung, erhältlich auf eduki. Für die nächste Kunststunde lässt sich das Heft auf einer Pinnwand merken. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0832-pin1</guid>
+      <pubDate>Tue, 08 Dec 2026 05:30:03 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0832/pin-1.jpg" type="image/jpeg" length="175617" />
+      <media:content url="https://stiftolu.github.io/hefte/N0832/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
