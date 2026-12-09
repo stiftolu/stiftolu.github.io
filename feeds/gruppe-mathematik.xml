@@ -140,5 +140,14 @@
       <enclosure url="https://stiftolu.github.io/hefte/D0010/pin-1.jpg" type="image/jpeg" length="233601" />
       <media:content url="https://stiftolu.github.io/hefte/D0010/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
+    <item>
+      <title>Zehnerfreunde üben in Klasse 2 – Ergänzen bis 100 in drei Niveaus</title>
+      <link>https://stiftolu.github.io/hefte/N0003/</link>
+      <description>Aus 3 + 7 wird 30 + 70: Zehnerfreunde bis 10 und bis 100 stehen im ersten Kapitel. Danach geht es um das Ergänzen bis zum nächsten Zehner und bis 100, am Ende um Rechengeschichten, in denen etwas fehlt. Alle 52 Seiten, erhältlich auf eduki, enthalten drei Niveaus, Lösungen und eine Handreichung. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0003-pin1</guid>
+      <pubDate>Wed, 09 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0003/pin-1.jpg" type="image/jpeg" length="203809" />
+      <media:content url="https://stiftolu.github.io/hefte/N0003/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
   </channel>
 </rss>

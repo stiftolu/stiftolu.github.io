@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Buchstaben lernen in Klasse 1: Laute hören, nachspuren, schreiben</title>
-      <link>https://stiftolu.github.io/hefte/N0049/</link>
-      <description>Zuerst den ersten Laut heraushören, dann große und kleine Druckbuchstaben nachspuren und kurze Wörter schreiben: So ist das Übungsheft aufgebaut. Am Ende steht die Frage nach Anlaut, Inlaut und Auslaut. Zum Preis von 1,99 € sind 50 Seiten mit drei Niveaus und Lösungen erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0049-pin1</guid>
-      <pubDate>Sun, 15 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0049/pin-1.jpg" type="image/jpeg" length="142243" />
-      <media:content url="https://stiftolu.github.io/hefte/N0049/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Alphabetisch ordnen in Klasse 2: ABC kennen und Wörterliste anlegen</title>
       <link>https://stiftolu.github.io/hefte/N0031/</link>
       <description>Welcher Buchstabe kommt davor, welcher danach? Das ABC wird auch rückwärts gesprochen, dann folgen Wörter nach dem ersten und zweiten Buchstaben. Am Ende legen die Kinder eine eigene Wörterliste an. Verteilt über 48 Seiten mit drei Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Tue, 08 Dec 2026 05:30:04 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0080/pin-1.jpg" type="image/jpeg" length="183945" />
       <media:content url="https://stiftolu.github.io/hefte/N0080/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Pronomen Klasse 3 – Nomen ersetzen und Wiederholungen vermeiden</title>
+      <link>https://stiftolu.github.io/hefte/N0082/</link>
+      <description>Wiederholungen im Text lassen sich vermeiden, wenn Nomen durch Pronomen ersetzt werden. Das üben Kinder in Klasse 3 im Kapitel „Nomen ersetzen“, nachdem sie ich, du, er, sie, es, wir, ihr und sie kennengelernt haben. Zum Schluss geht es um mein, dein, sein, ihr, unser und euer. Alle 48 Seiten mit Lösungen, Handreichung und 3 Niveaus sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0082-pin1</guid>
+      <pubDate>Wed, 09 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0082/pin-1.jpg" type="image/jpeg" length="216976" />
+      <media:content url="https://stiftolu.github.io/hefte/N0082/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
