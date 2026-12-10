@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Advent und Weihnachten Grundschule</description>
     <language>de-de</language>
     <item>
-      <title>Advent in Klasse 4: Nullentrick und Umkehraufgabe beim Teilen bis 1 000 000</title>
-      <link>https://stiftolu.github.io/hefte/D0023/</link>
-      <description>Der Nullentrick macht aus 63 000 : 9 schnell 7 000. Zur Kontrolle dient die Umkehraufgabe, und zuletzt suchen Kinder in Klasse 4 auch Fehler in fertigen Rechnungen. Handreichung, Lösungen und 48 Seiten: erhältlich auf eduki bei Stiftolu. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-D0023-pin2</guid>
-      <pubDate>Tue, 01 Dec 2026 05:30:05 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/D0023/pin-2.jpg" type="image/jpeg" length="199237" />
-      <media:content url="https://stiftolu.github.io/hefte/D0023/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Papiersterne basteln für den Advent – Kunstheft Klasse 3 mit Sternenkette</title>
       <link>https://stiftolu.github.io/hefte/N0658/</link>
       <description>Zacken zählen, gleichmäßig zeichnen, schneiden, falten, kleben: So entsteht Schritt für Schritt ein Papierstern für die Adventszeit. Danach gestalten die Kinder eine Sternenkette mit Mustern aus Formen und Farben. Scheren-Regeln, Farben mischen und warme und kalte Farben sind ebenfalls dabei. 48 Seiten in 3 Niveaus mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Wed, 09 Dec 2026 05:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N1051/pin-1.jpg" type="image/jpeg" length="199340" />
       <media:content url="https://stiftolu.github.io/hefte/N1051/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Nikolaus im Sachunterricht Klasse 3: Woher kommen Mandarinen, Nüsse, Datteln?</title>
+      <link>https://stiftolu.github.io/hefte/N0663/</link>
+      <description>Woher kommen Mandarinen, Nüsse und Datteln aus dem Nikolausstiefel? Drei Kapitel für Klasse 3 gehen Früchten und Ländern nach, lesen Karten und verfolgen den Weg zu uns. Der Umfang: 46 Seiten, gestuft in 3 Niveaus, plus Lösungen und Handreichung, erhältlich auf eduki. Wie verbinden Sie Adventsthemen mit Sachunterricht? #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0663-pin1</guid>
+      <pubDate>Thu, 10 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0663/pin-1.jpg" type="image/jpeg" length="180882" />
+      <media:content url="https://stiftolu.github.io/hefte/N0663/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
