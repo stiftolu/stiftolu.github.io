@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Abenteuergeschichten schreiben in Klasse 4: Auslöser, Hindernis, Ausgang</title>
-      <link>https://stiftolu.github.io/hefte/N0490/</link>
-      <description>Was macht ein Abenteuer aus? Auslöser, Hindernis und Ausgang erkennen die Kinder zuerst, dann sammeln sie Wörter und planen ihre eigene Erzählung. Geschrieben wird im dritten Kapitel. 48 Seiten für Klasse 4, mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0490-pin1</guid>
-      <pubDate>Tue, 17 Nov 2026 05:30:04 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0490/pin-1.jpg" type="image/jpeg" length="235885" />
-      <media:content url="https://stiftolu.github.io/hefte/N0490/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Wegbeschreibung in Deutsch Klasse 4: Wege und Orte mit Orientierungswörtern</title>
-      <link>https://stiftolu.github.io/hefte/N0496/</link>
-      <description>Orientierungswörter, die richtige Reihenfolge und genaue Angaben: Das braucht eine gute Wegbeschreibung. Drei Kapitel üben genau das und enden mit dem Selbst-Schreiben. 48 Seiten für Klasse 4 mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0496-pin1</guid>
-      <pubDate>Tue, 17 Nov 2026 05:30:04 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0496/pin-1.jpg" type="image/jpeg" length="201377" />
-      <media:content url="https://stiftolu.github.io/hefte/N0496/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Körpersprache verstehen in Klasse 4: Mimik, Gestik und Haltung deuten</title>
       <link>https://stiftolu.github.io/hefte/N0516/</link>
       <description>Gesichter sprechen, Hände und Haltung ebenfalls. Im Deutschheft für Klasse 4 deuten Kinder Mimik, Gestik und Körperhaltung und prüfen, ob das zu den Worten passt. 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Thu, 10 Dec 2026 05:30:08 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0115/pin-1.jpg" type="image/jpeg" length="165611" />
       <media:content url="https://stiftolu.github.io/hefte/N0115/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>ABC-Reihenfolge üben: Buchstaben von A bis Z ordnen in Klasse 1</title>
+      <link>https://stiftolu.github.io/hefte/N0116/</link>
+      <description>Von A bis Z in der richtigen Reihenfolge: Kinder in Klasse 1 ergänzen fehlende Buchstaben in ABC-Reihen und ordnen große und kleine Buchstaben einander zu. Dahinter steckt ein Übungsheft mit drei Niveaus, mit Hilfe, allein oder zum Knobeln. Lösungen zur Selbstkontrolle und eine Handreichung gehören dazu. Der Umfang: 48 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0116-pin1</guid>
+      <pubDate>Fri, 11 Dec 2026 05:30:10 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0116/pin-1.jpg" type="image/jpeg" length="191625" />
+      <media:content url="https://stiftolu.github.io/hefte/N0116/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Spannend erzählen – Einleitung, Hauptteil und Schluss üben, Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0089/</link>
+      <description>Einleitung, Hauptteil und Schluss bilden das Gerüst jeder Erzählung. In Klasse 4 ordnen Kinder Geschichtenteile, bauen Spannung bis zum Höhepunkt auf und feilen an Satzanfängen. Auch Gefühle, treffende Verben und wörtliche Rede kommen vor. Zusammen sind es 48 Seiten mit drei Niveaus und Musterlösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0089-pin1</guid>
+      <pubDate>Fri, 11 Dec 2026 05:30:10 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0089/pin-1.jpg" type="image/jpeg" length="241565" />
+      <media:content url="https://stiftolu.github.io/hefte/N0089/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

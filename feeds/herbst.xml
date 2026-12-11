@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Herbst Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Halloween-Woche in Klasse 1: Zahlen zerlegen und rechnen bis 20</title>
-      <link>https://stiftolu.github.io/hefte/alt-2251310/</link>
-      <description>Kürbisse zerlegen und Süßes sammeln: Zwei Kapitel führen durch den Zahlenraum bis 20, ganz ohne Zehnerübergang. Je Stufe gibt es eine Seite, dazu Abschluss-Check, Lösungen und Handreichung. Alle 27 Seiten gehören zum Shop Stiftolu, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-alt-2251310-pin1</guid>
-      <pubDate>Sat, 24 Oct 2026 16:03:15 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/alt-2251310/pin-1.jpg" type="image/jpeg" length="191604" />
-      <media:content url="https://stiftolu.github.io/hefte/alt-2251310/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Martinstag im Sachunterricht Klasse 4: Teilen, Helfen und Kinderrechte</title>
       <link>https://stiftolu.github.io/hefte/N0562/</link>
       <description>Was bedeutet Teilen, und wer braucht gerade Hilfe? Rund um den Martinstag denken Viertklässler über das Zusammenleben nach, lesen über Kinderrechte und lernen den Brauch des Laternenumzugs kennen. Auf 48 Seiten in drei Niveaus, mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Thu, 10 Dec 2026 05:30:08 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0876/pin-1.jpg" type="image/jpeg" length="200764" />
       <media:content url="https://stiftolu.github.io/hefte/N0876/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Mit dem Suchrahmen sehen: Ausschnitte wählen im Kunstunterricht, Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0817/</link>
+      <description>Ein Suchrahmen aus Papier, und plötzlich steckt ein Gesicht in einem Gegenstand: Kinder wählen Ausschnitte, lernen den Zoom kennen und vergleichen Froschblick mit Vogelblick. Aus einem Ausschnitt gestalten sie ein eigenes Bild, ganz ohne Tablet und Handy. Beigelegt sind 46 Seiten in 3 Niveaus mit Lösungen, erhältlich auf eduki, für Klasse 4. Was sehen Ihre Kinder im Suchrahmen zuerst? #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0817-pin1</guid>
+      <pubDate>Fri, 11 Dec 2026 05:30:10 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0817/pin-1.jpg" type="image/jpeg" length="131038" />
+      <media:content url="https://stiftolu.github.io/hefte/N0817/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
