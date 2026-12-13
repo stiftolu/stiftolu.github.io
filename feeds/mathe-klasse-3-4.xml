@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Mathe Klasse 3 und 4 Übungen</description>
     <language>de-de</language>
     <item>
-      <title>Spendenlauf im Mathe-Unterricht: Runden zählen, Beträge berechnen, Klasse 3</title>
-      <link>https://stiftolu.github.io/hefte/N0471/</link>
-      <description>Eine Klasse läuft für den guten Zweck, und gerechnet wird mit Strichliste, Tabelle und Säulendiagramm. Runden werden gezählt, in Meter umgerechnet und in Euro verwandelt, am Ende steht der Vergleich mit dem Spendenziel. Die Namen und Beträge sind erfunden. Zu haben sind 48 Seiten in 3 Niveaus mit Lösungen, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0471-pin1</guid>
-      <pubDate>Sun, 25 Oct 2026 05:30:03 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0471/pin-1.jpg" type="image/jpeg" length="208322" />
-      <media:content url="https://stiftolu.github.io/hefte/N0471/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Mathe im Garten: Beete messen, Saatgut wiegen, Ernte planen – Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0463/</link>
-      <description>Ein Schulgarten, drei Kapitel: Beete messen, Saatgut und Ernte wiegen, Beete planen. Berechnet wird der Umfang, umgewandelt werden Gramm und Kilogramm, am Ende vergleichen die Viertklässler zwei Pläne. Alle Zahlen sind ausgedacht, Lösungen liegen bei. Auf 48 Seiten in 3 Niveaus, erhältlich auf eduki im Shop Stiftolu. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0463-pin1</guid>
-      <pubDate>Sun, 25 Oct 2026 05:30:03 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0463/pin-1.jpg" type="image/jpeg" length="215919" />
-      <media:content url="https://stiftolu.github.io/hefte/N0463/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Längen in Meter, Zentimeter und mit Komma schreiben – Klasse 3</title>
       <link>https://stiftolu.github.io/hefte/N0478/</link>
       <description>Dieselbe Länge kann man auf drei Arten aufschreiben: mit einer Einheit, mit zwei Einheiten oder mit Komma. Das Übungsheft für Klasse 3 übt alle drei und lässt am Ende vergleichen, ordnen und rechnen. Auf 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Sat, 12 Dec 2026 05:30:08 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0010/pin-1.jpg" type="image/jpeg" length="186309" />
       <media:content url="https://stiftolu.github.io/hefte/N0010/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Längen und Gewichte umrechnen in Klasse 3: mm, cm, m, km, g und kg</title>
+      <link>https://stiftolu.github.io/hefte/N0012/</link>
+      <description>Vom Millimeter bis zum Kilometer, vom Gramm bis zum Kilogramm: Hier werden die Einheiten kennengelernt, geschätzt und ganzzahlig umgerechnet. Merkkästen mit Beispiel stehen direkt vor den Aufgaben. Sachaufgaben zu Schulweg, Einkauf und Backen runden das Ganze ab. Auf 50 Seiten mit drei Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0012-pin1</guid>
+      <pubDate>Sun, 13 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0012/pin-1.jpg" type="image/jpeg" length="209544" />
+      <media:content url="https://stiftolu.github.io/hefte/N0012/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Schriftlich multiplizieren mit Übertrag – Heft für Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0015/</link>
+      <description>Von 213 · 3 bis 23 · 14 reicht der Weg durch drei Kapitel: einstelliger Faktor ohne Übertrag, mit Übertrag, dann zweistellig mit zwei Teilprodukten. Vorgemachte Aufgaben und Merkkästen helfen beim Einstieg. Auf drei Niveaus verteilt, sind Aufgaben und Lösungen auf 52 Seiten erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0015-pin1</guid>
+      <pubDate>Sun, 13 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0015/pin-1.jpg" type="image/jpeg" length="211103" />
+      <media:content url="https://stiftolu.github.io/hefte/N0015/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Was ist Zeit? Ethik in Klasse 4: Zeit erleben und gestalten</title>
-      <link>https://stiftolu.github.io/hefte/N0613/</link>
-      <description>Warum zieht sich eine Stunde manchmal und rast ein andermal vorbei? Drei Kapitel über gefühlte Zeit, Gestern, heute, morgen und das Verschenken von Zeit regen zum Nachdenken an. Das Ethikmaterial hat 48 Seiten, drei Niveaus, Lösungen und Handreichung und ist erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0613-pin1</guid>
-      <pubDate>Mon, 30 Nov 2026 05:30:08 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0613/pin-1.jpg" type="image/jpeg" length="165654" />
-      <media:content url="https://stiftolu.github.io/hefte/N0613/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Schall und Töne erforschen in Klasse 4: Schwingung, Echo, hoch und tief</title>
-      <link>https://stiftolu.github.io/hefte/N0623/</link>
-      <description>Wie entsteht ein Ton, wie wandert er durch Luft, Wasser und feste Stoffe, und warum kommt ein Echo zurück? Vier Kapitel gehen auch Lautstärke und Tonhöhe nach und fragen, wie sich Lärm senken lässt. 60 Seiten mit drei Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0623-pin1</guid>
-      <pubDate>Mon, 30 Nov 2026 05:30:08 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0623/pin-1.jpg" type="image/jpeg" length="204850" />
-      <media:content url="https://stiftolu.github.io/hefte/N0623/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Was ich gut kann: Ethik in Klasse 1 mit Lesen und Malen</title>
       <link>https://stiftolu.github.io/hefte/N0628/</link>
       <description>Jeder kann etwas, und Üben gehört dazu: Das erfahren Erstklässler beim Lesen und Malen. Drei Kapitel nehmen Können und Üben in den Blick und enden mit Das kann ich gut. Mit 48 Seiten, drei Niveaus, Lösungen und Handreichung erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Sat, 12 Dec 2026 05:30:08 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0122/pin-1.jpg" type="image/jpeg" length="172273" />
       <media:content url="https://stiftolu.github.io/hefte/N0122/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Gesund frühstücken in Klasse 1: Lebensmittel sortieren und Pausenbrot planen</title>
+      <link>https://stiftolu.github.io/hefte/N0118/</link>
+      <description>Was gehört aufs Pausenbrot? Erstklässler ordnen Lebensmittel in Gruppen wie aus Korn, aus Milch sowie Obst und Gemüse und stellen ein Pausenbrot aus drei Dingen zusammen. Ein eigenes Kapitel erklärt, warum Wasser als Getränk dazugehört. Das gesamte Übungsheft mit 46 Seiten, Lösungen und Handreichung ist erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0118-pin1</guid>
+      <pubDate>Sun, 13 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0118/pin-1.jpg" type="image/jpeg" length="223441" />
+      <media:content url="https://stiftolu.github.io/hefte/N0118/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Einfache Maschinen für Klasse 4: Hebel, Rolle und Zahnrad im Sachunterricht</title>
+      <link>https://stiftolu.github.io/hefte/N0135/</link>
+      <description>Schere, Zange, Flaschenöffner, Schubkarre und Wippe: An diesen Alltagsgegenständen lernen Viertklässler den Hebel mit Drehpunkt, Kraftarm und Lastarm kennen. Danach folgen Rad, Rolle und Rampe sowie Zahnräder. Alle Aufgaben gibt es auf drei Niveaus, die 50 Seiten mit Lösungen und Handreichung sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0135-pin1</guid>
+      <pubDate>Sun, 13 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0135/pin-1.jpg" type="image/jpeg" length="162634" />
+      <media:content url="https://stiftolu.github.io/hefte/N0135/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
