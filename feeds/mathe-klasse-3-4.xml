@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Mathe Klasse 3 und 4 Übungen</description>
     <language>de-de</language>
     <item>
-      <title>Längen in Meter, Zentimeter und mit Komma schreiben – Klasse 3</title>
-      <link>https://stiftolu.github.io/hefte/N0478/</link>
-      <description>Dieselbe Länge kann man auf drei Arten aufschreiben: mit einer Einheit, mit zwei Einheiten oder mit Komma. Das Übungsheft für Klasse 3 übt alle drei und lässt am Ende vergleichen, ordnen und rechnen. Auf 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0478-pin1</guid>
-      <pubDate>Mon, 26 Oct 2026 05:30:03 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0478/pin-1.jpg" type="image/jpeg" length="249857" />
-      <media:content url="https://stiftolu.github.io/hefte/N0478/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Taschenrechner kontrollieren: Überschlag, Tippfehler und Umkehraufgabe, Klasse 4</title>
       <link>https://stiftolu.github.io/hefte/N0476/</link>
       <description>Eine Null zu viel eingetippt, und das Ergebnis stimmt nicht mehr. Wie man so etwas bemerkt, üben Viertklässler hier mit Überschlag, Vergleich mit der Anzeige und Umkehraufgabe. Außerdem lesen sie die Anzeige, finden Zahlenmuster und entscheiden, wann Kopfrechnen schneller ist. Zahlen reichen bis 1 000 000, geliefert werden 48 Seiten, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Sun, 13 Dec 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0015/pin-1.jpg" type="image/jpeg" length="211103" />
       <media:content url="https://stiftolu.github.io/hefte/N0015/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Runden und Überschlagen in Klasse 4: Zehner, Hunderter, Tausender</title>
+      <link>https://stiftolu.github.io/hefte/N0024/</link>
+      <description>Ab fünf wird aufgerundet: Diese Regel üben Kinder an Zehnern, Hundertern und Tausendern. Danach folgt der Überschlag bei Plus und Minus, mit kleinen Sachaufgaben und der Frage, ob ein Ergebnis passen kann. Zum Heft gehören 44 Seiten mit drei Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0024-pin1</guid>
+      <pubDate>Mon, 14 Dec 2026 11:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0024/pin-1.jpg" type="image/jpeg" length="214442" />
+      <media:content url="https://stiftolu.github.io/hefte/N0024/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
