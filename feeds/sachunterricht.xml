@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Was ich gut kann: Ethik in Klasse 1 mit Lesen und Malen</title>
-      <link>https://stiftolu.github.io/hefte/N0628/</link>
-      <description>Jeder kann etwas, und Üben gehört dazu: Das erfahren Erstklässler beim Lesen und Malen. Drei Kapitel nehmen Können und Üben in den Blick und enden mit Das kann ich gut. Mit 48 Seiten, drei Niveaus, Lösungen und Handreichung erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0628-pin1</guid>
-      <pubDate>Tue, 01 Dec 2026 05:30:05 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0628/pin-1.jpg" type="image/jpeg" length="178384" />
-      <media:content url="https://stiftolu.github.io/hefte/N0628/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gut entscheiden in Klasse 4: Folgen bedenken und Fehler wiedergutmachen</title>
-      <link>https://stiftolu.github.io/hefte/N0597/</link>
-      <description>Was passiert, wenn ich mich so entscheide? Mit Alltagssituationen denken Viertklässler über Folgen nach, überlegen, wann man Hilfe holt, und finden Wege, einen Fehler wiedergutzumachen. Das Ethikheft enthält 48 Seiten, drei Niveaus, Lösungen und Handreichung und ist erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0597-pin1</guid>
-      <pubDate>Tue, 01 Dec 2026 05:30:05 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0597/pin-1.jpg" type="image/jpeg" length="243665" />
-      <media:content url="https://stiftolu.github.io/hefte/N0597/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Jung und Alt in Klasse 4: Generationen, Lebenswege und Respekt</title>
       <link>https://stiftolu.github.io/hefte/N0616/</link>
       <description>Großeltern, Eltern, Kinder: Menschen verschiedener Generationen leben zusammen. In drei Kapiteln beschäftigen sich Viertklässler mit Lebenswegen, lernen voneinander und üben, einander zu achten. Insgesamt 48 Seiten in drei Niveaus mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Sun, 13 Dec 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0135/pin-1.jpg" type="image/jpeg" length="162634" />
       <media:content url="https://stiftolu.github.io/hefte/N0135/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Stadt im Mittelalter für Klasse 4 – Stadtmauer, Zunft und Markttag</title>
+      <link>https://stiftolu.github.io/hefte/N0148/</link>
+      <description>Stadtmauer, Tore, Marktplatz, Gassen und Brunnen: Kurze Sachtexte beschreiben den Aufbau einer mittelalterlichen Stadt. Außerdem folgen die Kinder dem Weg vom Lehrling zum Meister und erleben einen Markttag mit Münzen und Tauschhandel. In jedem Kapitel steht der Vergleich mit heute, in 3 Niveaus und mit Lösungen. Dazu gibt es eine Handreichung; alle 48 Seiten sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0148-pin1</guid>
+      <pubDate>Mon, 14 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0148/pin-1.jpg" type="image/jpeg" length="218384" />
+      <media:content url="https://stiftolu.github.io/hefte/N0148/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Magnete erforschen in Klasse 2: anziehen und abstoßen mit Lösungen</title>
+      <link>https://stiftolu.github.io/hefte/N0123/</link>
+      <description>Was zieht ein Magnet an, und was bleibt liegen? Zweitklässler sortieren Dinge aus Eisen, Holz, Papier, Kunststoff, Glas und Wolle und lernen, dass nicht jedes Metall magnetisch ist. Danach folgen Nordpol und Südpol, Magnete im Alltag und Regeln für den sicheren Umgang. Das Übungsheft mit 50 Seiten ist erhältlich auf eduki, in drei Niveaus mit Lösungen. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0123-pin1</guid>
+      <pubDate>Mon, 14 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0123/pin-1.jpg" type="image/jpeg" length="201689" />
+      <media:content url="https://stiftolu.github.io/hefte/N0123/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

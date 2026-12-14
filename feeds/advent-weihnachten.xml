@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Advent und Weihnachten Grundschule</description>
     <language>de-de</language>
     <item>
-      <title>Weihnachtsbäckerei im Advent: Mathe-Sachaufgaben für Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0170/</link>
-      <description>Wie rechnet man ein Rezept um, wenn mehr oder weniger Bleche gebraucht werden? Die Weihnachtsbäckerei liefert dafür Sachaufgaben mit mal und geteilt, erst für eins, dann für alle. Partneraufgaben und ein Abschluss-Check ergänzen die drei Stufen. Zum Wochenplan im Advent passen die 48 Seiten mit Handreichung und Lösungen, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0170-pin2</guid>
-      <pubDate>Thu, 03 Dec 2026 05:30:02 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0170/pin-2.jpg" type="image/jpeg" length="191181" />
-      <media:content url="https://stiftolu.github.io/hefte/N0170/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Advent-Kunst: Stern-Ornament entwerfen durch Spiegeln und Drehen, Klasse 4</title>
       <link>https://stiftolu.github.io/hefte/N0655/</link>
       <description>Ein Stern entsteht aus wiederholten Formen: Spitzen werden gespiegelt und gedreht, bis ein eigenes Ornament für den Advent fertig ist. Das dritte Kapitel führt zum Adventsstern der Kinder selbst. Dazu gibt es drei Niveaus, Lösungen und Handreichung auf 46 Seiten, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Sat, 12 Dec 2026 05:30:08 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/alt-2286700/pin-3.jpg" type="image/jpeg" length="234884" />
       <media:content url="https://stiftolu.github.io/hefte/alt-2286700/pin-3.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Winter-Übungsheft Klasse 2: Plus und Minus in Schritten lösen</title>
+      <link>https://stiftolu.github.io/hefte/alt-2273127/</link>
+      <description>Ob Wochenplan, Förderstunde oder Hausaufgabe: Das Material passt zu jedem Rahmen. Alle Kinder arbeiten am selben Thema, jedes in seinem Tempo auf einer von drei Stufen. Fortschritts-Stifte zeigen das Erreichte, 24 Seiten sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-alt-2273127-pin3</guid>
+      <pubDate>Mon, 14 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/alt-2273127/pin-3.jpg" type="image/jpeg" length="129479" />
+      <media:content url="https://stiftolu.github.io/hefte/alt-2273127/pin-3.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
