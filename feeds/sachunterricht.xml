@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Jung und Alt in Klasse 4: Generationen, Lebenswege und Respekt</title>
-      <link>https://stiftolu.github.io/hefte/N0616/</link>
-      <description>Großeltern, Eltern, Kinder: Menschen verschiedener Generationen leben zusammen. In drei Kapiteln beschäftigen sich Viertklässler mit Lebenswegen, lernen voneinander und üben, einander zu achten. Insgesamt 48 Seiten in drei Niveaus mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0616-pin1</guid>
-      <pubDate>Tue, 01 Dec 2026 05:30:05 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0616/pin-1.jpg" type="image/jpeg" length="180533" />
-      <media:content url="https://stiftolu.github.io/hefte/N0616/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Krabbeltiere und Insekten im Rätselheft: Käfer und Zecke, Klasse 3</title>
       <link>https://stiftolu.github.io/hefte/alt-2277557/</link>
       <description>Der Käfer hat sechs Beine, die Zecke acht: Mit solchen Merkmalen ordnen Drittklässler Krabbeltiere zu und vergleichen zwei davon in eigenen Worten. Dazu gehören Suchsel, Wortschlange, Silbenrätsel, Lückenwörter, Kreuzworträtsel und Buchstabensalat. Drei Niveaus, Lösungen und eine Handreichung mit etwa 95 Minuten Zeitbedarf runden das ab. Alle 20 Seiten sind erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Mon, 14 Dec 2026 05:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0123/pin-1.jpg" type="image/jpeg" length="201689" />
       <media:content url="https://stiftolu.github.io/hefte/N0123/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Vom Schaf zum Wollpullover: Wolle verarbeiten in Klasse 3</title>
+      <link>https://stiftolu.github.io/hefte/N0210/</link>
+      <description>Scheren, waschen, kämmen, spinnen: Auf diesem Weg wird aus der Wolle eines Schafs ein Faden. Im Sachunterricht der dritten Klasse bringen Schüler die Schritte in die richtige Reihenfolge, lernen Berufe rund um den Pullover kennen und begründen, warum es gut ist, ihn lange zu tragen. Zu den 48 Seiten gehören drei Niveaus, Lösungen und eine Handreichung, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0210-pin1</guid>
+      <pubDate>Tue, 15 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0210/pin-1.jpg" type="image/jpeg" length="183376" />
+      <media:content url="https://stiftolu.github.io/hefte/N0210/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
