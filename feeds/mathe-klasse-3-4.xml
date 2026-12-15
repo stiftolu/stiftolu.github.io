@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Mathe Klasse 3 und 4 Übungen</description>
     <language>de-de</language>
     <item>
-      <title>Taschenrechner kontrollieren: Überschlag, Tippfehler und Umkehraufgabe, Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0476/</link>
-      <description>Eine Null zu viel eingetippt, und das Ergebnis stimmt nicht mehr. Wie man so etwas bemerkt, üben Viertklässler hier mit Überschlag, Vergleich mit der Anzeige und Umkehraufgabe. Außerdem lesen sie die Anzeige, finden Zahlenmuster und entscheiden, wann Kopfrechnen schneller ist. Zahlen reichen bis 1 000 000, geliefert werden 48 Seiten, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0476-pin1</guid>
-      <pubDate>Tue, 27 Oct 2026 05:30:02 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0476/pin-1.jpg" type="image/jpeg" length="231389" />
-      <media:content url="https://stiftolu.github.io/hefte/N0476/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Würfel und Quader in Klasse 4 – Kantenmodelle, Rauminhalt, Päckchen packen</title>
       <link>https://stiftolu.github.io/hefte/N0493/</link>
       <description>Wie viele Einheitswürfel passen in ein Päckchen? Vier Kapitel führen von Ecken, Kanten und Flächen über Kantenmodelle und das Zählen des Rauminhalts bis zum Packen und Stapeln. 62 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Mon, 14 Dec 2026 11:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0024/pin-1.jpg" type="image/jpeg" length="214442" />
       <media:content url="https://stiftolu.github.io/hefte/N0024/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Halbschriftlich multiplizieren – Klasse 3, Schritt für Schritt zerlegen</title>
+      <link>https://stiftolu.github.io/hefte/N0026/</link>
+      <description>23 · 4 wird zu 20 · 4 plus 3 · 4: Dieser Rechenweg steht im Mittelpunkt. Vorher üben die Kinder Zehnerzahlen mal Einer, danach folgen Sachaufgaben mit Malaufgaben. Hunderterfeld, Zahlenstrahl und Stellenwerttafel machen die Schritte sichtbar. Mit 48 Seiten, Lösungen und drei Niveaus erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0026-pin1</guid>
+      <pubDate>Tue, 15 Dec 2026 11:30:05 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0026/pin-1.jpg" type="image/jpeg" length="218133" />
+      <media:content url="https://stiftolu.github.io/hefte/N0026/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
