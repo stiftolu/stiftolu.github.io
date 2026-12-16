@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Krabbeltiere und Insekten im Rätselheft: Käfer und Zecke, Klasse 3</title>
-      <link>https://stiftolu.github.io/hefte/alt-2277557/</link>
-      <description>Der Käfer hat sechs Beine, die Zecke acht: Mit solchen Merkmalen ordnen Drittklässler Krabbeltiere zu und vergleichen zwei davon in eigenen Worten. Dazu gehören Suchsel, Wortschlange, Silbenrätsel, Lückenwörter, Kreuzworträtsel und Buchstabensalat. Drei Niveaus, Lösungen und eine Handreichung mit etwa 95 Minuten Zeitbedarf runden das ab. Alle 20 Seiten sind erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-alt-2277557-pin1</guid>
-      <pubDate>Wed, 02 Dec 2026 05:30:02 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/alt-2277557/pin-1.jpg" type="image/jpeg" length="212291" />
-      <media:content url="https://stiftolu.github.io/hefte/alt-2277557/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Wildkräuter am Ackerrand erkennen und Feldraine verstehen, Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0575/</link>
-      <description>Spaziergang am Feldrand: Welche Regeln gelten dort, und wie helfen Feldrain und Lerchenfenster den Tieren? Diese Fragen schließen das Heft für den Sachunterricht ab. Handreichung inklusive, 64 Seiten, bei Stiftolu erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0575-pin2</guid>
-      <pubDate>Wed, 02 Dec 2026 05:30:02 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0575/pin-2.jpg" type="image/jpeg" length="186882" />
-      <media:content url="https://stiftolu.github.io/hefte/N0575/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Abschied von der Grundschule: Ethik Klasse 4 am Schuljahresende</title>
       <link>https://stiftolu.github.io/hefte/N0723/</link>
       <description>Vier Jahre Grundschule liegen hinter den Kindern: Was war schön, was bleibt? In diesem Ethik-Übungsheft sammeln sie Erinnerungen, benennen Freude, Neugier, Sorge und Wehmut und überlegen, wem sie danken. Auch die Frage, was in die neue Schule mitgenommen wird, bekommt Platz. 48 Seiten, drei Niveaus, Lösungen und Beispielantworten, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Tue, 15 Dec 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0210/pin-1.jpg" type="image/jpeg" length="183376" />
       <media:content url="https://stiftolu.github.io/hefte/N0210/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Getreidearten erkennen in Klasse 3 – vom Feld über die Mühle zum Brot</title>
+      <link>https://stiftolu.github.io/hefte/N0128/</link>
+      <description>Weizen, Roggen, Gerste, Hafer oder Mais? Schüler der Klasse 3 erkennen Getreidearten an Ähre, Granne, Rispe und Kolben und folgen dem Korn bis in die Bäckerei. Ein Kapitel führt vom Feld über Mähdrescher und Mühle zum Mehl, ein weiteres vom Mehl zum Brot. Auf 48 Seiten stehen 3 Niveaus, Lösungen und Handreichung bereit, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0128-pin1</guid>
+      <pubDate>Wed, 16 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0128/pin-1.jpg" type="image/jpeg" length="217510" />
+      <media:content url="https://stiftolu.github.io/hefte/N0128/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Gesunde Ernährung in Klasse 4: Nährstoffe, Ernährungskreis und Zucker</title>
+      <link>https://stiftolu.github.io/hefte/N0221/</link>
+      <description>Energie, Aufbau, Schutz: Viertklässler lernen die Aufgaben der Nährstoffe kennen und ordnen Lebensmittel dem Ernährungskreis zu. Sie schätzen ein, wovon man viel und wovon man wenig braucht. Für Freiarbeit und Wochenplan gibt es 48 Seiten mit Lösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0221-pin1</guid>
+      <pubDate>Wed, 16 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0221/pin-1.jpg" type="image/jpeg" length="216679" />
+      <media:content url="https://stiftolu.github.io/hefte/N0221/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
