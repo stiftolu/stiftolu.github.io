@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Abschied von der Grundschule: Ethik Klasse 4 am Schuljahresende</title>
-      <link>https://stiftolu.github.io/hefte/N0723/</link>
-      <description>Vier Jahre Grundschule liegen hinter den Kindern: Was war schön, was bleibt? In diesem Ethik-Übungsheft sammeln sie Erinnerungen, benennen Freude, Neugier, Sorge und Wehmut und überlegen, wem sie danken. Auch die Frage, was in die neue Schule mitgenommen wird, bekommt Platz. 48 Seiten, drei Niveaus, Lösungen und Beispielantworten, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0723-pin1</guid>
-      <pubDate>Wed, 02 Dec 2026 05:30:02 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0723/pin-1.jpg" type="image/jpeg" length="199777" />
-      <media:content url="https://stiftolu.github.io/hefte/N0723/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Hinschauen statt wegschauen: Goldene Regel und Zivilcourage in Ethik Klasse 4</title>
       <link>https://stiftolu.github.io/hefte/N0724/</link>
       <description>Soll man zuschauen oder eingreifen? Diese Frage steht im dritten Kapitel, davor geht es um die Goldene Regel und um Umgangsformen. Das Ethik-Übungsheft hat drei Niveaus, Lösungen und eine Handreichung. Mit 48 Seiten erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Wed, 16 Dec 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0221/pin-1.jpg" type="image/jpeg" length="216679" />
       <media:content url="https://stiftolu.github.io/hefte/N0221/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Tiere sind angepasst: Tarnung, Schnäbel und Füße im Sachtext, Klasse 3</title>
+      <link>https://stiftolu.github.io/hefte/N0145/</link>
+      <description>Maulwurf, Specht, Ente, Fisch und Biber: Ihre Körperteile passen zur Lebensweise, und genau das lesen und begründen die Kinder in kurzen Sachtexten. Dazu kommen Tarnfarben und Warnfarben heimischer Tiere sowie Schnäbel und Füße der Vögel. Ob mit Hilfe, allein oder zum Knobeln, Lösungen und Handreichung sind dabei, 48 Seiten erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0145-pin1</guid>
+      <pubDate>Thu, 17 Dec 2026 05:30:08 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0145/pin-1.jpg" type="image/jpeg" length="211251" />
+      <media:content url="https://stiftolu.github.io/hefte/N0145/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
