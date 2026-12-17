@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Lesen und Malen in Klasse 1: Die Geburtstagsfeier, Fragesätze beantworten</title>
-      <link>https://stiftolu.github.io/hefte/N0507/</link>
-      <description>Fragen zur Geburtstagsfeier lesen Erstklässler selbst und beantworten sie, indem sie malen. Danach folgen der Geburtstagstisch und ein eigenes Feier-Bild. 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0507-pin1</guid>
-      <pubDate>Sat, 21 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0507/pin-1.jpg" type="image/jpeg" length="220069" />
-      <media:content url="https://stiftolu.github.io/hefte/N0507/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Klassenzeitung planen in Klasse 3: Schlagzeilen, Interview und Umfrage</title>
       <link>https://stiftolu.github.io/hefte/N0511/</link>
       <description>Eine Klassenzeitung braucht Rubriken, Schlagzeilen, ein Interview und eine Umfrage. Genau diese Bausteine üben Drittklässler in drei Kapiteln, bis die Zeitungsseite steht. 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Mon, 14 Dec 2026 05:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0113/pin-1.jpg" type="image/jpeg" length="190911" />
       <media:content url="https://stiftolu.github.io/hefte/N0113/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Worttrennung am Zeilenende: Silben, ck, ch, sch und st, Klasse 3</title>
+      <link>https://stiftolu.github.io/hefte/N0247/</link>
+      <description>Wo darf ein Wort am Zeilenende getrennt werden? Nach Silben, am Silbengelenk, bei st – nur ck, ch und sch bleiben zusammen. Zum Schluss folgen zusammengesetzte Wörter, erst nach Wortteilen, dann nach Silben. 48 Seiten in 3 Niveaus mit Lösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0247-pin1</guid>
+      <pubDate>Thu, 17 Dec 2026 11:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0247/pin-1.jpg" type="image/jpeg" length="188698" />
+      <media:content url="https://stiftolu.github.io/hefte/N0247/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
