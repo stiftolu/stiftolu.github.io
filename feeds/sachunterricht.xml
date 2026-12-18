@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Hinschauen statt wegschauen: Goldene Regel und Zivilcourage in Ethik Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0724/</link>
-      <description>Soll man zuschauen oder eingreifen? Diese Frage steht im dritten Kapitel, davor geht es um die Goldene Regel und um Umgangsformen. Das Ethik-Übungsheft hat drei Niveaus, Lösungen und eine Handreichung. Mit 48 Seiten erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0724-pin1</guid>
-      <pubDate>Wed, 02 Dec 2026 05:30:03 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0724/pin-1.jpg" type="image/jpeg" length="219886" />
-      <media:content url="https://stiftolu.github.io/hefte/N0724/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Was macht uns zu Menschen? Philosophieren über Mensch, Tier und Roboter, Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0736/</link>
-      <description>Wo liegt der Unterschied zwischen Mensch und Tier, und was würde sich bei einem Roboter ändern? Das Übungsheft für Ethik regt zum Philosophieren an und endet mit dem Kapitel Menschen fragen nach. Dazu kommen drei Niveaus, Lösungen, Handreichung und 48 Seiten, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0736-pin1</guid>
-      <pubDate>Thu, 03 Dec 2026 05:30:02 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0736/pin-1.jpg" type="image/jpeg" length="192060" />
-      <media:content url="https://stiftolu.github.io/hefte/N0736/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Orff-Instrumente kennen: Xylophon, Glockenspiel, Klanghölzer und Trommel, Klasse 3</title>
       <link>https://stiftolu.github.io/hefte/N0755/</link>
       <description>Xylophon, Glockenspiel, Klanghölzer, Rassel und Trommel: Fünf Instrumente werden nach Holz, Metall und Fell sortiert. Dazu kommen Regeln im Umgang mit den Instrumenten und erste Rhythmen. Umfang: 48 Seiten in drei Niveaus mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Thu, 17 Dec 2026 05:30:08 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0145/pin-1.jpg" type="image/jpeg" length="211251" />
       <media:content url="https://stiftolu.github.io/hefte/N0145/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Mülltrennung in Klasse 2: Welcher Abfall kommt in welche Tonne</title>
+      <link>https://stiftolu.github.io/hefte/N0125/</link>
+      <description>Aus welchem Stoff ist ein Abfall, und wohin gehört er? Zweitklässler ordnen Papier, Glas, Kunststoff, Metall und Essensreste der Papiertonne, der Gelben Tonne, der Biotonne, dem Restmüll oder dem Glascontainer zu. Sie erfahren auch, dass Tonnenfarben nicht überall gleich sind. Lösungen liegen bei, 50 Seiten erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0125-pin1</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0125/pin-1.jpg" type="image/jpeg" length="230185" />
+      <media:content url="https://stiftolu.github.io/hefte/N0125/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Feuerwehr und Notruf 112 – Sachunterricht Klasse 3 mit Brandschutz zu Hause</title>
+      <link>https://stiftolu.github.io/hefte/N0126/</link>
+      <description>Wer ruft an, was ist passiert, wo brennt es? Mit den W-Fragen üben Kinder den Notruf über die 112 und lernen dazu Fahrzeuge, Schutzkleidung und Aufgaben der Feuerwehr kennen. Rauchmelder und freier Rettungsweg gehören zum Brandschutz zu Hause, ganz ohne Versuch mit Feuer. Drei Stufen, Handreichung und Lösungen auf 50 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0126-pin1</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0126/pin-1.jpg" type="image/jpeg" length="198049" />
+      <media:content url="https://stiftolu.github.io/hefte/N0126/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
