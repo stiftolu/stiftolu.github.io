@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Wahrheit und Lüge: ehrlich sein und Vertrauen schützen, Ethik Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0746/</link>
-      <description>Wo endet ein Irrtum, wo beginnt eine Lüge? Hier fragen drei Kapitel, was eine Lüge ausmacht, warum Menschen lügen und wie sich die Wahrheit freundlich sagen lässt. So geht es um Ehrlichkeit und darum, Vertrauen zu schützen. Insgesamt 46 Seiten mit drei Niveaus, Lösungen und Handreichung sind erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0746-pin1</guid>
-      <pubDate>Fri, 04 Dec 2026 05:30:06 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0746/pin-1.jpg" type="image/jpeg" length="139429" />
-      <media:content url="https://stiftolu.github.io/hefte/N0746/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Vorbilder und Idole: Echt oder nur Show? Ethik für Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0743/</link>
-      <description>Was macht ein Vorbild aus, und wann ist es nur Show? Die Kapitel gehen den Eigenschaften bewundernswerter Menschen nach und enden bei der Frage, wie man selbst gern wäre. Zusammen ergibt das 48 Seiten in drei Niveaus mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0743-pin1</guid>
-      <pubDate>Sat, 05 Dec 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0743/pin-1.jpg" type="image/jpeg" length="189925" />
-      <media:content url="https://stiftolu.github.io/hefte/N0743/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Um Hilfe bitten und Hilfe annehmen: Ethik Klasse 3, freundlich fragen</title>
       <link>https://stiftolu.github.io/hefte/N0792/</link>
       <description>Allein, mit Tipp oder mit Hilfe? Drittklässler sortieren Situationen, überlegen, wen sie in Schule und Familie fragen können, und üben genaue Bitten mit Danke. Hilfe annehmen ist stark: Auch diesen Gedanken erklären sie. Mit Partneraufgaben, einer eigenen Hilfe-Karte, drei Niveaus und Lösungen auf 48 Seiten ist es erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Sat, 19 Dec 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0249/pin-1.jpg" type="image/jpeg" length="153553" />
       <media:content url="https://stiftolu.github.io/hefte/N0249/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Himmelsrichtungen lernen mit Sonne, Kompass und Wegen, Klasse 3</title>
+      <link>https://stiftolu.github.io/hefte/N0129/</link>
+      <description>Norden, Osten, Süden, Westen: Drittklässler lernen die Reihenfolge im Uhrzeigersinn, nutzen den Lauf der Sonne, den Mittagsschatten und den Kompass und folgen Wegen in einem erfundenen Dorf. Der Hinweis, nie direkt in die Sonne zu schauen, gehört fest dazu. Handreichung, Lösungen und drei Niveaus füllen 48 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0129-pin1</guid>
+      <pubDate>Sun, 20 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0129/pin-1.jpg" type="image/jpeg" length="233350" />
+      <media:content url="https://stiftolu.github.io/hefte/N0129/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Medien verstehen in Klasse 4: Werbung erkennen und Quellen prüfen</title>
+      <link>https://stiftolu.github.io/hefte/N0217/</link>
+      <description>Woran lässt sich Werbung erkennen? Kinder der vierten Klasse suchen Kennzeichnung und Übertreibung, ordnen Medien aus dem Alltag ihren Zwecken zu und unterscheiden Fakt und Meinung. Alle Anzeigen und Produkte im Material sind erfunden. 62 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0217-pin1</guid>
+      <pubDate>Sun, 20 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0217/pin-1.jpg" type="image/jpeg" length="165377" />
+      <media:content url="https://stiftolu.github.io/hefte/N0217/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
