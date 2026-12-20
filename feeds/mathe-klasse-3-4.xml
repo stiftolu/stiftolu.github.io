@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Mathe Klasse 3 und 4 Übungen</description>
     <language>de-de</language>
     <item>
-      <title>Fußballturnier im Mathe-Unterricht: Spielplan und Tore auswerten, Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0465/</link>
-      <description>Wann beginnt das nächste Spiel? Mit dieser Frage startet der Spielplan in einem erfundenen Schulturnier, und Viertklässler rechnen Spielzeit und Pausen zusammen. Danach zählen sie Tore mit der Strichliste, lesen Tabelle und Säulendiagramm und teilen Kinder gleichmäßig auf Mannschaften auf, auch mit Rest. Mit 48 Seiten, 3 Niveaus, Lösungen und Handreichung erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0465-pin1</guid>
-      <pubDate>Thu, 05 Nov 2026 05:30:04 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0465/pin-1.jpg" type="image/jpeg" length="232704" />
-      <media:content url="https://stiftolu.github.io/hefte/N0465/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Wie Instrumente klingen: Schwingung, Saiten und Rohre, Musik Klasse 3</title>
       <link>https://stiftolu.github.io/hefte/N0589/</link>
       <description>Ohne Schwingung kein Ton. Drittklässler erfahren, was bei Saite, Luft, Fell und Platte schwingt, und ordnen Instrumente nach zupfen, streichen, blasen und schlagen. Gearbeitet wird mit Lesetexten und Bildern, ohne Hörbeispiele. 46 Seiten, erhältlich auf eduki, mit Lösungen. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Fri, 18 Dec 2026 11:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0041/pin-1.jpg" type="image/jpeg" length="212712" />
       <media:content url="https://stiftolu.github.io/hefte/N0041/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Schriftlich addieren mit großen Zahlen – Überträge üben in Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0047/</link>
+      <description>3124 + 2541 ohne Übertrag, 4587 + 2678 mit Übertrag: Von solchen vierstelligen Aufgaben geht es zu fünfstelligen Zahlen mit Überträgen über mehrere Stellen. Im dritten Kapitel folgen Sachaufgaben und der Überschlag auf Tausender. Zusammen sind es 48 Seiten mit drei Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0047-pin1</guid>
+      <pubDate>Sun, 20 Dec 2026 11:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0047/pin-1.jpg" type="image/jpeg" length="178571" />
+      <media:content url="https://stiftolu.github.io/hefte/N0047/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
