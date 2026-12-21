@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Um Hilfe bitten und Hilfe annehmen: Ethik Klasse 3, freundlich fragen</title>
-      <link>https://stiftolu.github.io/hefte/N0792/</link>
-      <description>Allein, mit Tipp oder mit Hilfe? Drittklässler sortieren Situationen, überlegen, wen sie in Schule und Familie fragen können, und üben genaue Bitten mit Danke. Hilfe annehmen ist stark: Auch diesen Gedanken erklären sie. Mit Partneraufgaben, einer eigenen Hilfe-Karte, drei Niveaus und Lösungen auf 48 Seiten ist es erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0792-pin1</guid>
-      <pubDate>Sun, 06 Dec 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0792/pin-1.jpg" type="image/jpeg" length="191246" />
-      <media:content url="https://stiftolu.github.io/hefte/N0792/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Haustiere kennenlernen: Steckbriefe zu Hund, Katze und Kaninchen, Klasse 2</title>
       <link>https://stiftolu.github.io/hefte/N0104/</link>
       <description>Vier Haustiere, vier Steckbriefe: Hund, Katze, Kaninchen und Meerschweinchen. Zweitklässler lesen, beantworten Fragen, vergleichen die Tiere und schreiben am Ende selbst einen Tier-Steckbrief. Insgesamt 48 Seiten mit Lösungen sind erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Sun, 20 Dec 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0217/pin-1.jpg" type="image/jpeg" length="165377" />
       <media:content url="https://stiftolu.github.io/hefte/N0217/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Fahrrad und Verkehr in Klasse 4: Ausrüstung prüfen, Vorfahrt klären</title>
+      <link>https://stiftolu.github.io/hefte/N0134/</link>
+      <description>Vor der Radfahrausbildung stellt sich die Frage: Welche Teile gehören an ein verkehrssicheres Fahrrad? Vier Kapitel führen von der Ausrüstung über sicheres Verhalten mit Schulterblick und Handzeichen bis zu Verkehrszeichen, Vorfahrt und Abbiegen. Regeln nach StVO und StVZO, drei Niveaus, Lösungen und Handreichung: 62 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0134-pin1</guid>
+      <pubDate>Mon, 21 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0134/pin-1.jpg" type="image/jpeg" length="234134" />
+      <media:content url="https://stiftolu.github.io/hefte/N0134/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
