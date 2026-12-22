@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Haustiere kennenlernen: Steckbriefe zu Hund, Katze und Kaninchen, Klasse 2</title>
-      <link>https://stiftolu.github.io/hefte/N0104/</link>
-      <description>Vier Haustiere, vier Steckbriefe: Hund, Katze, Kaninchen und Meerschweinchen. Zweitklässler lesen, beantworten Fragen, vergleichen die Tiere und schreiben am Ende selbst einen Tier-Steckbrief. Insgesamt 48 Seiten mit Lösungen sind erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0104-pin1</guid>
-      <pubDate>Sun, 06 Dec 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0104/pin-1.jpg" type="image/jpeg" length="211096" />
-      <media:content url="https://stiftolu.github.io/hefte/N0104/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Ehrliche Komplimente in Klasse 3: Lob geben, annehmen und Worte finden</title>
-      <link>https://stiftolu.github.io/hefte/N0772/</link>
-      <description>Echtes Lob oder nur Schmeichelei? Kinder unterscheiden Komplimente von Spott, finden genaue und freundliche Worte und üben, ein Kompliment mit „Danke“ anzunehmen. Am Ende planen sie eine freiwillige Kompliment-Runde für die Klasse. Das Ethikheft hat 48 Seiten mit drei Niveaus und Lösungen und ist erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0772-pin1</guid>
-      <pubDate>Mon, 07 Dec 2026 05:30:02 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0772/pin-1.jpg" type="image/jpeg" length="174565" />
-      <media:content url="https://stiftolu.github.io/hefte/N0772/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Laut und leise, schnell und langsam: Lautstärke und Tempo, Musik Klasse 4</title>
       <link>https://stiftolu.github.io/hefte/N0814/</link>
       <description>Von pp bis ff, von crescendo bis decrescendo: Das Übungsheft für den Musikunterricht liest Lautstärke-Zeichen in einem Spielplan und ordnet Szenen das passende Tempo zu. Am Ende planen Kinder für einen eigenen Sprechvers Lautstärke und Tempo. Zur Verfügung stehen 50 Seiten in 3 Niveaus mit Lösungen, erhältlich auf eduki, für Klasse 4. Wie wecken Sie im Musikunterricht ein Gefühl für Dynamik? #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Mon, 21 Dec 2026 05:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0134/pin-1.jpg" type="image/jpeg" length="234134" />
       <media:content url="https://stiftolu.github.io/hefte/N0134/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Insekten verstehen: Körperbau und Verwandlung mit Sachtexten, Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0136/</link>
+      <description>Kopf, Brust und Hinterleib: Kurze Sachtexte erklären, wie Insekten gebaut sind und wie sie sich von Spinnen unterscheiden. Weiter geht es mit der Verwandlung von Schmetterling und Marienkäfer, mit und ohne Puppe. Die Aufgaben sind in drei Niveaus gestuft und werden durch Lösungen ergänzt, 50 Seiten insgesamt, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0136-pin1</guid>
+      <pubDate>Tue, 22 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0136/pin-1.jpg" type="image/jpeg" length="243062" />
+      <media:content url="https://stiftolu.github.io/hefte/N0136/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sternbilder erkennen: Großer Wagen und Kassiopeia für Klasse 4 im Sachunterricht</title>
+      <link>https://stiftolu.github.io/hefte/N0137/</link>
+      <description>Warum ist der Mond kein Stern? Kurze Sachtexte klären, was einen Stern ausmacht und was Planeten, Flugzeuge und Sternschnuppen davon unterscheidet. Viertklässler beschreiben außerdem den Großen Wagen, den Kleinen Wagen und die Kassiopeia. Mit 3 Niveaus und Lösungen umfasst es 50 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0137-pin1</guid>
+      <pubDate>Tue, 22 Dec 2026 05:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0137/pin-1.jpg" type="image/jpeg" length="192456" />
+      <media:content url="https://stiftolu.github.io/hefte/N0137/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
