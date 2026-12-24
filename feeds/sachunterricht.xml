@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Früher und heute: Leben vor 100 Jahren in Sachtexten, Klasse 3</title>
-      <link>https://stiftolu.github.io/hefte/N0106/</link>
-      <description>Eine Dorfschule mit Schiefertafel, ein Waschtag mit Waschbrett, eine Wohnung mit Kohleofen: Davon erzählen die Sachtexte in drei Kapiteln. Zu jedem Text gibt es Fragen zum Ankreuzen und Wörter zum Schreiben. 3 Niveaus, Lösungen und Handreichung sind bei den 48 Seiten dabei, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0106-pin1</guid>
-      <pubDate>Tue, 08 Dec 2026 05:30:03 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0106/pin-1.jpg" type="image/jpeg" length="199563" />
-      <media:content url="https://stiftolu.github.io/hefte/N0106/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Licht und Schatten im Sachunterricht: Klasse 2 in der dunklen Jahreszeit</title>
-      <link>https://stiftolu.github.io/hefte/N0111/</link>
-      <description>Taschenlampe, Sonne, Mond: Was leuchtet selbst und was wirft Licht nur zurück? Das klären Zweitklässler im ersten Kapitel, bevor sie erforschen, wie ein Schatten entsteht und wann er lang oder kurz ist. Im Herbst und Winter geht es zuletzt um helle Kleidung, Reflektoren und Licht am Fahrrad. Alle 50 Seiten sind in drei Niveaus gegliedert, erhältlich auf eduki mit Lösungen und Handreichung. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0111-pin1</guid>
-      <pubDate>Wed, 09 Dec 2026 05:30:06 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0111/pin-1.jpg" type="image/jpeg" length="209459" />
-      <media:content url="https://stiftolu.github.io/hefte/N0111/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Meine Stärken kennenlernen: Ethik Klasse 3, was ich gut kann</title>
       <link>https://stiftolu.github.io/hefte/N0775/</link>
       <description>Ausdauernd, zuverlässig, hilfsbereit: Stärken-Wörter wie diese lernen Kinder in Klasse 3 kennen und ordnen sie Beispielen zu. Sie finden Stärken und Schwächen bei sich und anderen und überlegen freundlich, was sie noch lernen. Zum Schluss steht ein kleiner Plan, um etwas zu verändern. Mit 48 Seiten, drei Niveaus und Lösungen ist es erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Wed, 23 Dec 2026 05:30:08 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0289/pin-1.jpg" type="image/jpeg" length="208886" />
       <media:content url="https://stiftolu.github.io/hefte/N0289/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Lebensraum Teich – Pflanzenzonen, Tiere und Gewässerschutz in Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0253/</link>
+      <description>Vom Ufer bis ins tiefe Wasser: Viertklässler ordnen Teichpflanzen ihren Zonen zu und erklären, wie Schilf, Seerose und Wasserpest angepasst sind. Fisch, Stockente, Wasserläufer und Frosch zeigen, wie Tiere im und am Wasser atmen und sich bewegen. Regeln am Gewässer und Schutzmaßnahmen runden das Thema ab. Erhältlich auf eduki, 48 Seiten mit Lösungen. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0253-pin1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:30:05 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0253/pin-1.jpg" type="image/jpeg" length="150756" />
+      <media:content url="https://stiftolu.github.io/hefte/N0253/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Kartoffel im Sachunterricht Klasse 4: von der Knolle bis zum Teller</title>
+      <link>https://stiftolu.github.io/hefte/N0254/</link>
+      <description>Vorkeimen, Legen, Häufeln, Ernten: Wie wächst aus einer Knolle eine Pflanze, und was geschieht im Jahreslauf? Kinder lernen die Teile der Kartoffelpflanze kennen, begründen die dunkle, kühle Lagerung und erfahren, welche Teile man nicht isst. Kurze Sachtexte, drei Stufen und Lösungen auf 48 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0254-pin1</guid>
+      <pubDate>Thu, 24 Dec 2026 05:30:05 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0254/pin-1.jpg" type="image/jpeg" length="220340" />
+      <media:content url="https://stiftolu.github.io/hefte/N0254/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
