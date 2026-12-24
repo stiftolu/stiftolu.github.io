@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Mathe Klasse 3 und 4 Übungen</description>
     <language>de-de</language>
     <item>
-      <title>Fermi-Aufgaben in Klasse 4: Schätzen und Überschlagen mit Bezugsgrößen</title>
-      <link>https://stiftolu.github.io/hefte/N0532/</link>
-      <description>Wie viele Schritte geht ein Kind in einer Woche zur Schule? Solche Fragen lassen sich nur mit Annahmen und Bezugsgrößen beantworten. In drei Kapiteln üben Viertklässler das, auf 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0532-pin1</guid>
-      <pubDate>Mon, 09 Nov 2026 05:30:04 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0532/pin-1.jpg" type="image/jpeg" length="228542" />
-      <media:content url="https://stiftolu.github.io/hefte/N0532/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Ethik Klasse 4: Wer bin ich? Stärken, Gefühle und Werte kennenlernen</title>
       <link>https://stiftolu.github.io/hefte/N0506/</link>
       <description>Stärken und Grenzen, Gefühle ausdrücken, Was mir wichtig ist, Ich in der Gruppe: Vier Kapitel begleiten Viertklässler bei der Frage nach dem eigenen Ich. Werte wie Ehrlichkeit, Hilfsbereitschaft und Fairness werden an Alltagsfällen abgewogen. 62 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Tue, 22 Dec 2026 11:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0054/pin-1.jpg" type="image/jpeg" length="200570" />
       <media:content url="https://stiftolu.github.io/hefte/N0054/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Uhrzeiten minutengenau lesen in Klasse 3: Analoguhr und 24 Stunden</title>
+      <link>https://stiftolu.github.io/hefte/N0071/</link>
+      <description>Wie spät ist es genau? Mit Analoguhren lernen Drittklässler, die Zeiger auf die Minute genau zu lesen und Nachmittagszeiten in der 24-Stunden-Schreibweise festzuhalten. Fahrpläne und Stundenpläne bilden das dritte Kapitel. Enthalten sind drei Niveaus, Lösungen und Handreichung, und die 48 Seiten sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0071-pin1</guid>
+      <pubDate>Thu, 24 Dec 2026 11:30:07 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0071/pin-1.jpg" type="image/jpeg" length="196621" />
+      <media:content url="https://stiftolu.github.io/hefte/N0071/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
