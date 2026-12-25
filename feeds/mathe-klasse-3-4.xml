@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Mathe Klasse 3 und 4 Übungen</description>
     <language>de-de</language>
     <item>
-      <title>Ethik Klasse 4: Wer bin ich? Stärken, Gefühle und Werte kennenlernen</title>
-      <link>https://stiftolu.github.io/hefte/N0506/</link>
-      <description>Stärken und Grenzen, Gefühle ausdrücken, Was mir wichtig ist, Ich in der Gruppe: Vier Kapitel begleiten Viertklässler bei der Frage nach dem eigenen Ich. Werte wie Ehrlichkeit, Hilfsbereitschaft und Fairness werden an Alltagsfällen abgewogen. 62 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0506-pin1</guid>
-      <pubDate>Tue, 10 Nov 2026 05:30:28 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0506/pin-1.jpg" type="image/jpeg" length="230138" />
-      <media:content url="https://stiftolu.github.io/hefte/N0506/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Umfang von Beeten berechnen und Gramm in Kilogramm umwandeln, Klasse 4</title>
       <link>https://stiftolu.github.io/hefte/N0463/</link>
       <description>Wie viel Einfassung braucht ein Beet und wie schwer ist die Ernte? Solche Fragen stehen im Mittelpunkt dieses Mathe-Übungshefts für die vierte Klasse. Dazu kommen Aufgaben zu Meter und Zentimeter, Gramm und Kilogramm und zur Planung von Reihen, Pflanzen und Wasser. Tipps, Lösungen und Handreichung stehen auf 48 Seiten bereit, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Thu, 24 Dec 2026 11:30:07 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0071/pin-1.jpg" type="image/jpeg" length="196621" />
       <media:content url="https://stiftolu.github.io/hefte/N0071/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Maßstab verstehen in Klasse 4 – vom Plan zur Wirklichkeit und zurück</title>
+      <link>https://stiftolu.github.io/hefte/N0079/</link>
+      <description>Zwischen Plan und Wirklichkeit liegt der Maßstab, und genau den rechnen Viertklässler hier durch: von 1 : 10 über 1 : 100 bis 1 : 1000. In drei Kapiteln geht es vom Plan zur Wirklichkeit, zurück zum Plan und zum Vergrößern bei kleinen Tieren. 48 Seiten mit drei Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0079-pin1</guid>
+      <pubDate>Fri, 25 Dec 2026 11:30:05 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0079/pin-1.jpg" type="image/jpeg" length="208943" />
+      <media:content url="https://stiftolu.github.io/hefte/N0079/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
