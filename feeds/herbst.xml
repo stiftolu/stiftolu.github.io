@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Herbst Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Martinstag im Sachunterricht Klasse 4: Teilen, Helfen und Kinderrechte</title>
-      <link>https://stiftolu.github.io/hefte/N0562/</link>
-      <description>Was bedeutet Teilen, und wer braucht gerade Hilfe? Rund um den Martinstag denken Viertklässler über das Zusammenleben nach, lesen über Kinderrechte und lernen den Brauch des Laternenumzugs kennen. Auf 48 Seiten in drei Niveaus, mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0562-pin1</guid>
-      <pubDate>Thu, 29 Oct 2026 05:30:03 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0562/pin-1.jpg" type="image/jpeg" length="222394" />
-      <media:content url="https://stiftolu.github.io/hefte/N0562/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Halloween Kunst in Klasse 4: Kürbis schattieren und Schlagschatten zeichnen</title>
       <link>https://stiftolu.github.io/hefte/N0632/</link>
       <description>Von der Kugel zum Kürbis mit Rippen und weiter zum Stillleben mit Licht: Viertklässler üben, Körper räumlich zu zeichnen, eine Lichtquelle festzulegen und den Schlagschatten anzulegen. Zu Halloween ein passendes Kunstheft mit 50 Seiten, drei Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Fri, 11 Dec 2026 05:30:10 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0817/pin-1.jpg" type="image/jpeg" length="131038" />
       <media:content url="https://stiftolu.github.io/hefte/N0817/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Piktogramme gestalten in Klasse 4 – einfach, eindeutig und ohne Wörter</title>
+      <link>https://stiftolu.github.io/hefte/N0296/</link>
+      <description>Einfach, eindeutig und ohne Wörter – das prüfen Kinder in Klasse 4 an Beispielen. Danach vereinfachen sie Dinge Schritt für Schritt zu klaren Zeichen und lassen Unwichtiges weg. Malfelder, Ankreuzen und Partneraufgaben wechseln sich ab, 48 Seiten in 3 Niveaus mit Musterlösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0296-pin1</guid>
+      <pubDate>Fri, 25 Dec 2026 05:30:10 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0296/pin-1.jpg" type="image/jpeg" length="187967" />
+      <media:content url="https://stiftolu.github.io/hefte/N0296/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
