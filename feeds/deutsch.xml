@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Valentinstag Deutsch Klasse 2: Wortfelder sagen und sehen, treffende Verben</title>
-      <link>https://stiftolu.github.io/hefte/N0517/</link>
-      <description>Statt immer nur sagen oder sehen: Zwei Wortfelder bieten treffende Verben für Freundschaftsgeschichten zum Valentinstag. Das dritte Kapitel setzt sie in Texten ein. 48 Seiten für Klasse 2, mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0517-pin1</guid>
-      <pubDate>Sun, 22 Nov 2026 05:30:06 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0517/pin-1.jpg" type="image/jpeg" length="155188" />
-      <media:content url="https://stiftolu.github.io/hefte/N0517/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Doppelkonsonanten üben in Klasse 2 – Sonne, Mutter, Suppe richtig schreiben</title>
       <link>https://stiftolu.github.io/hefte/N0020/</link>
       <description>Ofen oder offen, Sonne, Mutter, Suppe: Zuerst hören Zweitklässler, ob der Selbstlaut kurz oder lang klingt, dann üben sie den doppelten Mitlaut. Lücken ergänzen, Silben trennen und Wörter sortieren führen in drei Kapiteln bis zu kurzen Sätzen. Auf 52 Seiten mit Lösungen und Handreichung ist das Übungsheft erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Sat, 26 Dec 2026 05:30:08 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0150/pin-1.jpg" type="image/jpeg" length="190335" />
       <media:content url="https://stiftolu.github.io/hefte/N0150/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Adjektive finden und genau beschreiben – Übungsheft für Klasse 2</title>
+      <link>https://stiftolu.github.io/hefte/N0152/</link>
+      <description>Farbe, Form, Größe, Gefühl: Zweitklässler fragen „Wie ist etwas?“ und sammeln Adjektive. Danach setzen sie die passende Endung nach der, die, das und ein, eine ein. Zum Schluss beschreiben sie Dinge und Tiere so genau, dass andere sie erraten. 46 Seiten mit drei Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0152-pin1</guid>
+      <pubDate>Sat, 26 Dec 2026 11:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0152/pin-1.jpg" type="image/jpeg" length="215133" />
+      <media:content url="https://stiftolu.github.io/hefte/N0152/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
