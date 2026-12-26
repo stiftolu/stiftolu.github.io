@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Klassenzeitung planen in Klasse 3: Schlagzeilen, Interview und Umfrage</title>
-      <link>https://stiftolu.github.io/hefte/N0511/</link>
-      <description>Eine Klassenzeitung braucht Rubriken, Schlagzeilen, ein Interview und eine Umfrage. Genau diese Bausteine üben Drittklässler in drei Kapiteln, bis die Zeitungsseite steht. 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0511-pin1</guid>
-      <pubDate>Sun, 22 Nov 2026 05:30:06 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0511/pin-1.jpg" type="image/jpeg" length="224566" />
-      <media:content url="https://stiftolu.github.io/hefte/N0511/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Valentinstag Deutsch Klasse 2: Wortfelder sagen und sehen, treffende Verben</title>
       <link>https://stiftolu.github.io/hefte/N0517/</link>
       <description>Statt immer nur sagen oder sehen: Zwei Wortfelder bieten treffende Verben für Freundschaftsgeschichten zum Valentinstag. Das dritte Kapitel setzt sie in Texten ein. 48 Seiten für Klasse 2, mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Thu, 17 Dec 2026 11:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0247/pin-1.jpg" type="image/jpeg" length="188698" />
       <media:content url="https://stiftolu.github.io/hefte/N0247/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Lesen und Malen mit Lagewörtern wie auf, unter und neben – Klasse 2</title>
+      <link>https://stiftolu.github.io/hefte/N0150/</link>
+      <description>Lagewörter wie auf, unter, neben, vor, hinter und zwischen entscheiden, wo etwas im Bild stehen soll. Zweitklässler lesen sie in Sätzen und malen die Dinge an die richtige Stelle. Weitere Kapitel widmen sich Merkmalen und einem ganzen Bild aus einem Text. 48 Seiten mit Musterlösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0150-pin1</guid>
+      <pubDate>Sat, 26 Dec 2026 05:30:08 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0150/pin-1.jpg" type="image/jpeg" length="190335" />
+      <media:content url="https://stiftolu.github.io/hefte/N0150/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

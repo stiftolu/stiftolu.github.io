@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Meine Stärken kennenlernen: Ethik Klasse 3, was ich gut kann</title>
-      <link>https://stiftolu.github.io/hefte/N0775/</link>
-      <description>Ausdauernd, zuverlässig, hilfsbereit: Stärken-Wörter wie diese lernen Kinder in Klasse 3 kennen und ordnen sie Beispielen zu. Sie finden Stärken und Schwächen bei sich und anderen und überlegen freundlich, was sie noch lernen. Zum Schluss steht ein kleiner Plan, um etwas zu verändern. Mit 48 Seiten, drei Niveaus und Lösungen ist es erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0775-pin1</guid>
-      <pubDate>Wed, 09 Dec 2026 05:30:06 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0775/pin-1.jpg" type="image/jpeg" length="198077" />
-      <media:content url="https://stiftolu.github.io/hefte/N0775/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Wenn Gefühle groß werden: zur Ruhe kommen, Ethik für Klasse 3</title>
       <link>https://stiftolu.github.io/hefte/N0779/</link>
       <description>Was tun, wenn Gefühle groß werden? Das Gefühle-Thermometer macht die Stärke sichtbar, Wege zur Ruhe zeigen Möglichkeiten, und am Ende steht ein eigener Ruhe-Plan. Erhältlich auf eduki: 48 Seiten in drei Niveaus mit Lösungen und Handreichung. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Thu, 24 Dec 2026 05:30:05 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0254/pin-1.jpg" type="image/jpeg" length="220340" />
       <media:content url="https://stiftolu.github.io/hefte/N0254/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Abwasser: Vom Wasserwerk über den Kanal zur Kläranlage – Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0324/</link>
+      <description>Woher kommt unser Wasser, und wohin fließt es nach dem Duschen? Viertklässler verfolgen den Weg vom Wasserwerk über den Wasserturm ins Haus und durch den Kanal zur Kläranlage. Lösungen, Handreichung und drei Niveaus gehören zu den 50 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0324-pin1</guid>
+      <pubDate>Sat, 26 Dec 2026 05:30:08 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0324/pin-1.jpg" type="image/jpeg" length="197550" />
+      <media:content url="https://stiftolu.github.io/hefte/N0324/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
