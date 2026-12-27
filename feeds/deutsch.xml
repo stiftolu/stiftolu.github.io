@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Doppelkonsonanten üben in Klasse 2 – Sonne, Mutter, Suppe richtig schreiben</title>
-      <link>https://stiftolu.github.io/hefte/N0020/</link>
-      <description>Ofen oder offen, Sonne, Mutter, Suppe: Zuerst hören Zweitklässler, ob der Selbstlaut kurz oder lang klingt, dann üben sie den doppelten Mitlaut. Lücken ergänzen, Silben trennen und Wörter sortieren führen in drei Kapiteln bis zu kurzen Sätzen. Auf 52 Seiten mit Lösungen und Handreichung ist das Übungsheft erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0020-pin1</guid>
-      <pubDate>Mon, 23 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0020/pin-1.jpg" type="image/jpeg" length="192638" />
-      <media:content url="https://stiftolu.github.io/hefte/N0020/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Sachtexte lesen in Klasse 4 – Natur und Technik verstehen</title>
       <link>https://stiftolu.github.io/hefte/N0051/</link>
       <description>Bienen, Regenwürmer, Fahrrad, Kompass und Mond: Die kurzen Sachtexte stammen aus Natur und Technik. Kinder in Klasse 4 markieren Schlüsselwörter, beantworten Fragen und prüfen, ob Aussagen stimmen. Dazu kommen Lösungen und drei Niveaus auf 46 Seiten, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Sat, 26 Dec 2026 11:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0152/pin-1.jpg" type="image/jpeg" length="215133" />
       <media:content url="https://stiftolu.github.io/hefte/N0152/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Elefant, Giraffe, Pinguin: Sachtexte aus dem Zoo lesen in Klasse 2</title>
+      <link>https://stiftolu.github.io/hefte/N0153/</link>
+      <description>Stimmt das oder stimmt das nicht? Solche Aussagen prüfen Kinder in Sachtexten über Pinguin, Eisbär und Seehund. Davor geht es um Elefant, Giraffe und Zebra, danach um Pflege und Regeln im Zoo. Lücken ergänzen, Antworten im Text suchen und eigene Fragen stellen – dazu 48 Seiten in drei Niveaus mit Lösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0153-pin1</guid>
+      <pubDate>Sun, 27 Dec 2026 11:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0153/pin-1.jpg" type="image/jpeg" length="236476" />
+      <media:content url="https://stiftolu.github.io/hefte/N0153/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
