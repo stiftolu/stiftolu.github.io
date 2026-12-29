@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Stromkreis verstehen in Klasse 4: Schalter, Leiter und Sicherheit</title>
-      <link>https://stiftolu.github.io/hefte/N0112/</link>
-      <description>Warum fließt Strom nur im geschlossenen Stromkreis? Kurze Sachtexte erklären Schalter, Leiter und Nichtleiter und führen zu Regeln für Steckdose, Kabel, Wasser und Batterien – ganz ohne Bau- oder Versuchsanleitung. Drei Niveaus, Lösungen und Handreichung sind inklusive, insgesamt 46 Seiten, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0112-pin1</guid>
-      <pubDate>Sat, 12 Dec 2026 05:30:08 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0112/pin-1.jpg" type="image/jpeg" length="189732" />
-      <media:content url="https://stiftolu.github.io/hefte/N0112/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Freebie: Takt und Rhythmus in Klasse 3: Taktstriche setzen, Noten ergänzen</title>
       <link>https://stiftolu.github.io/hefte/N0898/</link>
       <description>Freebie: Taktstriche setzen, fehlende Noten ergänzen und Rhythmen klatschen: Auf 40 Seiten üben Kinder in Klasse 3 den 2/4-, 3/4- und 4/4-Takt. Drei Niveaus, Lösungen und eine Handreichung gehören dazu, kostenlos erhältlich auf eduki im Shop Stiftolu. Welche Klatschübung bringt in Ihrer Musikstunde Ruhe in den Takt? #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Mon, 28 Dec 2026 11:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0160/pin-1.jpg" type="image/jpeg" length="226062" />
       <media:content url="https://stiftolu.github.io/hefte/N0160/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Unterwegs mit Bus, Bahn, Rad und Auto: Verkehrsmittel vergleichen, Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0330/</link>
+      <description>Wie kommen Kinder zur Schule und zum Ausflug, und was ist dabei klug und sicher? Ein Kapitel vergleicht Gehen, Radfahren, Bus, Bahn und Auto nach Abgasen, Platzbedarf und Gepäck, eine Umfrage zum Schulweg wird ausgewertet. Auf 50 Seiten mit drei Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0330-pin1</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:04 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0330/pin-1.jpg" type="image/jpeg" length="187665" />
+      <media:content url="https://stiftolu.github.io/hefte/N0330/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
