@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Mathe Klasse 3 und 4 Übungen</description>
     <language>de-de</language>
     <item>
-      <title>Umfang von Beeten berechnen und Gramm in Kilogramm umwandeln, Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0463/</link>
-      <description>Wie viel Einfassung braucht ein Beet und wie schwer ist die Ernte? Solche Fragen stehen im Mittelpunkt dieses Mathe-Übungshefts für die vierte Klasse. Dazu kommen Aufgaben zu Meter und Zentimeter, Gramm und Kilogramm und zur Planung von Reihen, Pflanzen und Wasser. Tipps, Lösungen und Handreichung stehen auf 48 Seiten bereit, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0463-pin2</guid>
-      <pubDate>Wed, 11 Nov 2026 05:30:06 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0463/pin-2.jpg" type="image/jpeg" length="238510" />
-      <media:content url="https://stiftolu.github.io/hefte/N0463/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Wie viel Geld bringt der Lauf? Mathematik beim Spendenlauf für Klasse 3</title>
-      <link>https://stiftolu.github.io/hefte/N0471/</link>
-      <description>Runden mal Euro je Runde: So entstehen die Beträge in diesem Übungsheft für die dritte Klasse. Gesammelt wird in einer Tabelle, ausgewertet im Säulendiagramm, gerecht verteilt auch mit Rest. Wer Differenzierung braucht, findet drei Niveaus und Lösungen. Insgesamt umfasst es 48 Seiten und ist erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0471-pin2</guid>
-      <pubDate>Fri, 13 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0471/pin-2.jpg" type="image/jpeg" length="199898" />
-      <media:content url="https://stiftolu.github.io/hefte/N0471/pin-2.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Umfang von Rahmen berechnen und Material planen – Werken in Klasse 4</title>
       <link>https://stiftolu.github.io/hefte/N0475/</link>
       <description>Bauen und Werken verlangt Mathematik: messen, umrechnen, addieren, planen. Viertklässler üben das an Leisten, Brettern, Rahmen, Beet-Einfassungen und Zäunen, schreiben Längen als 1 m 25 cm oder 1,25 m und lesen Schnittpläne. Gestuft in 3 Niveaus, mit Tipps, Partneraufgaben und Lösungen. Bezogen wird das PDF mit 50 Seiten, erhältlich auf eduki im Shop Stiftolu. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Fri, 25 Dec 2026 11:30:05 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0079/pin-1.jpg" type="image/jpeg" length="208943" />
       <media:content url="https://stiftolu.github.io/hefte/N0079/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Primzahlen und Quersumme – Teilbarkeit durch 3 prüfen in Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0325/</link>
+      <description>Wann ist eine Zahl durch 3 teilbar? Mit der Quersumme lässt sich das prüfen, ohne zu teilen. Viertklässler erkennen Primzahlen bis 100, begründen, warum 1 keine Primzahl ist, und zerlegen Zahlen in Primfaktoren. Merktexte und ein Tipp an jeder Aufgabe unterstützen das eigenständige Arbeiten. Mit drei Niveaus und Lösungen sind die 48 Seiten erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0325-pin1</guid>
+      <pubDate>Tue, 29 Dec 2026 05:30:09 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0325/pin-1.jpg" type="image/jpeg" length="188363" />
+      <media:content url="https://stiftolu.github.io/hefte/N0325/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Neujahr in Klasse 4: Jahreszahlen bis 10 000 lesen, zerlegen und ordnen</title>
+      <link>https://stiftolu.github.io/hefte/N0181/</link>
+      <description>Wie viele Jahre liegen zwischen zwei Jahreszahlen, und wie alt wird jemand im neuen Jahr? Zum Jahreswechsel üben Kinder in Klasse 4 vierstellige Zahlen: lesen, in Tausender, Hunderter, Zehner und Einer zerlegen, ordnen. In der Familien-Zeitreise lösen sie Sachaufgaben zu einer erfundenen Familie. 50 Seiten mit Lösungen, Handreichung und 3 Niveaus sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0181-pin1</guid>
+      <pubDate>Tue, 29 Dec 2026 05:30:09 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0181/pin-1.jpg" type="image/jpeg" length="229903" />
+      <media:content url="https://stiftolu.github.io/hefte/N0181/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
