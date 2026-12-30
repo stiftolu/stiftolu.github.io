@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Sachtexte lesen in Klasse 4 – Natur und Technik verstehen</title>
-      <link>https://stiftolu.github.io/hefte/N0051/</link>
-      <description>Bienen, Regenwürmer, Fahrrad, Kompass und Mond: Die kurzen Sachtexte stammen aus Natur und Technik. Kinder in Klasse 4 markieren Schlüsselwörter, beantworten Fragen und prüfen, ob Aussagen stimmen. Dazu kommen Lösungen und drei Niveaus auf 46 Seiten, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0051-pin1</guid>
-      <pubDate>Mon, 23 Nov 2026 05:30:08 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0051/pin-1.jpg" type="image/jpeg" length="204529" />
-      <media:content url="https://stiftolu.github.io/hefte/N0051/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Doppelkonsonanten richtig schreiben in Klasse 4: ck, tz und Silbengelenk</title>
       <link>https://stiftolu.github.io/hefte/N0514/</link>
       <description>Von kurz oder lang über Silbengelenk und Verlängern bis zu ck und tz: Vier Kapitel behandeln die Doppelkonsonanten in Klasse 4. Wortfamilien und Ausnahmen runden sie ab. Umfang 60 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Sun, 27 Dec 2026 11:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0153/pin-1.jpg" type="image/jpeg" length="236476" />
       <media:content url="https://stiftolu.github.io/hefte/N0153/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Fasching in Klasse 1 – Kostüm-Wörter Silbe für Silbe mitsprechen</title>
+      <link>https://stiftolu.github.io/hefte/N0185/</link>
+      <description>Tiger, Papagei, Banane: Wie viele Silben hat das Kostüm? Zur Faschingszeit bestimmen Kinder in Klasse 1 die Silbenzahl, setzen fehlende Silben ein und schreiben die Wörter selbst. Am Ende lesen sie kurze Sätze zum Fasching und schreiben sie ab. 46 Seiten mit 3 Niveaus und Lösungen sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0185-pin1</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:09 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0185/pin-1.jpg" type="image/jpeg" length="195947" />
+      <media:content url="https://stiftolu.github.io/hefte/N0185/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

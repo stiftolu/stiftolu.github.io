@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Freebie: Takt und Rhythmus in Klasse 3: Taktstriche setzen, Noten ergänzen</title>
-      <link>https://stiftolu.github.io/hefte/N0898/</link>
-      <description>Freebie: Taktstriche setzen, fehlende Noten ergänzen und Rhythmen klatschen: Auf 40 Seiten üben Kinder in Klasse 3 den 2/4-, 3/4- und 4/4-Takt. Drei Niveaus, Lösungen und eine Handreichung gehören dazu, kostenlos erhältlich auf eduki im Shop Stiftolu. Welche Klatschübung bringt in Ihrer Musikstunde Ruhe in den Takt? #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0898-pin1</guid>
-      <pubDate>Sat, 12 Dec 2026 05:30:08 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0898/pin-1.jpg" type="image/jpeg" length="197052" />
-      <media:content url="https://stiftolu.github.io/hefte/N0898/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Vom Samen zur Pflanze: Keimen und Wachsen in Klasse 2 beobachten</title>
       <link>https://stiftolu.github.io/hefte/N0122/</link>
       <description>Wurzel, Stängel, Blatt, Blüte: Zweitklässler lernen die Teile einer Pflanze kennen und erfahren an der Bohne, wie ein Samen keimt. Im dritten Kapitel forschen sie selbst, vermuten, beobachten und notieren das Wachstum von Kresse und Bohnen. Lösungen, Handreichung und drei Niveaus runden die 52 Seiten ab, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Tue, 29 Dec 2026 11:30:04 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0330/pin-1.jpg" type="image/jpeg" length="187665" />
       <media:content url="https://stiftolu.github.io/hefte/N0330/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Komponisten-Steckbriefe für Musik in Klasse 4 – Bach, Mozart, Beethoven</title>
+      <link>https://stiftolu.github.io/hefte/N0367/</link>
+      <description>Geburtsort, Todesort, Instrument und Zeit: Das entnehmen Kinder kurzen Steckbriefen über Bach, Mozart und Beethoven. Eine Zeitleiste ordnet die Lebensdaten, und die Lebensjahre werden berechnet. Hörbeispiele und Noten kommen nicht vor. Mit 3 Niveaus, Lösungen und Handreichung umfasst das Material 48 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0367-pin1</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:09 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0367/pin-1.jpg" type="image/jpeg" length="198131" />
+      <media:content url="https://stiftolu.github.io/hefte/N0367/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
