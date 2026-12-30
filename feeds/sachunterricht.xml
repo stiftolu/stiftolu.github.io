@@ -6,24 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Vom Samen zur Pflanze: Keimen und Wachsen in Klasse 2 beobachten</title>
-      <link>https://stiftolu.github.io/hefte/N0122/</link>
-      <description>Wurzel, Stängel, Blatt, Blüte: Zweitklässler lernen die Teile einer Pflanze kennen und erfahren an der Bohne, wie ein Samen keimt. Im dritten Kapitel forschen sie selbst, vermuten, beobachten und notieren das Wachstum von Kresse und Bohnen. Lösungen, Handreichung und drei Niveaus runden die 52 Seiten ab, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0122-pin1</guid>
-      <pubDate>Sat, 12 Dec 2026 05:30:08 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0122/pin-1.jpg" type="image/jpeg" length="172273" />
-      <media:content url="https://stiftolu.github.io/hefte/N0122/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Gesund frühstücken in Klasse 1: Lebensmittel sortieren und Pausenbrot planen</title>
-      <link>https://stiftolu.github.io/hefte/N0118/</link>
-      <description>Was gehört aufs Pausenbrot? Erstklässler ordnen Lebensmittel in Gruppen wie aus Korn, aus Milch sowie Obst und Gemüse und stellen ein Pausenbrot aus drei Dingen zusammen. Ein eigenes Kapitel erklärt, warum Wasser als Getränk dazugehört. Das gesamte Übungsheft mit 46 Seiten, Lösungen und Handreichung ist erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0118-pin1</guid>
-      <pubDate>Sun, 13 Dec 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0118/pin-1.jpg" type="image/jpeg" length="223441" />
-      <media:content url="https://stiftolu.github.io/hefte/N0118/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Einfache Maschinen für Klasse 4: Hebel, Rolle und Zahnrad im Sachunterricht</title>
       <link>https://stiftolu.github.io/hefte/N0135/</link>
       <description>Schere, Zange, Flaschenöffner, Schubkarre und Wippe: An diesen Alltagsgegenständen lernen Viertklässler den Hebel mit Drehpunkt, Kraftarm und Lastarm kennen. Danach folgen Rad, Rolle und Rampe sowie Zahnräder. Alle Aufgaben gibt es auf drei Niveaus, die 50 Seiten mit Lösungen und Handreichung sind erhältlich auf eduki. #Werbung</description>
@@ -274,6 +256,24 @@
       <pubDate>Wed, 30 Dec 2026 05:30:09 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0367/pin-1.jpg" type="image/jpeg" length="198131" />
       <media:content url="https://stiftolu.github.io/hefte/N0367/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Holz, Metall, Glas, Kunststoff, Stoff: Materialien vergleichen, Klasse 1</title>
+      <link>https://stiftolu.github.io/hefte/N0164/</link>
+      <description>Hart oder weich, rau oder glatt, biegsam oder fest? Erstklässler fühlen, vergleichen und sortieren Alltagsdinge aus Holz, Metall, Glas, Kunststoff und Stoff. Später wird geschaut und gehoben: durchsichtig, schwer oder leicht. Dazu kommen Lösungen, Handreichung und 3 Niveaus auf 48 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0164-pin1</guid>
+      <pubDate>Wed, 30 Dec 2026 11:30:05 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0164/pin-1.jpg" type="image/jpeg" length="233219" />
+      <media:content url="https://stiftolu.github.io/hefte/N0164/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Bundesländer, Nachbarländer und Kontinente – Sachunterricht Klasse 4</title>
+      <link>https://stiftolu.github.io/hefte/N0165/</link>
+      <description>16 Bundesländer mit ihren Hauptstädten, neun Nachbarländer, Kontinente und Ozeane: Das große Übungsheft führt in vier Kapiteln vom eigenen Bundesland zur ganzen Welt. Dazwischen beschreiben die Kinder Küste, Tiefland, Mittelgebirge und Alpen und finden Rhein, Elbe, Weser und Donau. Zu den 66 Seiten gehören Lösungen, eine Handreichung und 3 Niveaus, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0165-pin1</guid>
+      <pubDate>Wed, 30 Dec 2026 11:30:05 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0165/pin-1.jpg" type="image/jpeg" length="236414" />
+      <media:content url="https://stiftolu.github.io/hefte/N0165/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
