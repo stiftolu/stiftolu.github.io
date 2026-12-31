@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Sachunterricht Grundschule Material</description>
     <language>de-de</language>
     <item>
-      <title>Einfache Maschinen für Klasse 4: Hebel, Rolle und Zahnrad im Sachunterricht</title>
-      <link>https://stiftolu.github.io/hefte/N0135/</link>
-      <description>Schere, Zange, Flaschenöffner, Schubkarre und Wippe: An diesen Alltagsgegenständen lernen Viertklässler den Hebel mit Drehpunkt, Kraftarm und Lastarm kennen. Danach folgen Rad, Rolle und Rampe sowie Zahnräder. Alle Aufgaben gibt es auf drei Niveaus, die 50 Seiten mit Lösungen und Handreichung sind erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0135-pin1</guid>
-      <pubDate>Sun, 13 Dec 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0135/pin-1.jpg" type="image/jpeg" length="162634" />
-      <media:content url="https://stiftolu.github.io/hefte/N0135/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Stadt im Mittelalter für Klasse 4 – Stadtmauer, Zunft und Markttag</title>
       <link>https://stiftolu.github.io/hefte/N0148/</link>
       <description>Stadtmauer, Tore, Marktplatz, Gassen und Brunnen: Kurze Sachtexte beschreiben den Aufbau einer mittelalterlichen Stadt. Außerdem folgen die Kinder dem Weg vom Lehrling zum Meister und erleben einen Markttag mit Münzen und Tauschhandel. In jedem Kapitel steht der Vergleich mit heute, in 3 Niveaus und mit Lösungen. Dazu gibt es eine Handreichung; alle 48 Seiten sind erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Wed, 30 Dec 2026 11:30:05 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0165/pin-1.jpg" type="image/jpeg" length="236414" />
       <media:content url="https://stiftolu.github.io/hefte/N0165/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Früher und heute: Pferdekutsche, Waschbrett und Postkutsche für Klasse 2</title>
+      <link>https://stiftolu.github.io/hefte/N0167/</link>
+      <description>Pferdekutsche, Dampfeisenbahn, Waschbrett, Petroleumlampe und Telefon mit Wählscheibe stehen hier neben Bus, Waschmaschine und der Nachricht von heute. Zweitklässler vergleichen den Alltag von damals und heute und begründen, was leichter geworden ist. Drei Niveaus mit Lösungen gibt es in jedem der drei Kapitel. Insgesamt 50 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0167-pin1</guid>
+      <pubDate>Thu, 31 Dec 2026 11:30:05 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0167/pin-1.jpg" type="image/jpeg" length="185549" />
+      <media:content url="https://stiftolu.github.io/hefte/N0167/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
