@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Doppelkonsonanten richtig schreiben in Klasse 4: ck, tz und Silbengelenk</title>
-      <link>https://stiftolu.github.io/hefte/N0514/</link>
-      <description>Von kurz oder lang über Silbengelenk und Verlängern bis zu ck und tz: Vier Kapitel behandeln die Doppelkonsonanten in Klasse 4. Wortfamilien und Ausnahmen runden sie ab. Umfang 60 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0514-pin1</guid>
-      <pubDate>Wed, 25 Nov 2026 05:30:10 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0514/pin-1.jpg" type="image/jpeg" length="171325" />
-      <media:content url="https://stiftolu.github.io/hefte/N0514/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Gut zuhören und miteinander sprechen – Deutsch Klasse 3 mit Gesprächsregeln</title>
       <link>https://stiftolu.github.io/hefte/N0519/</link>
       <description>Gesprächsregeln, aktiv zuhören und nachfragen, freundliche Rückmeldung geben: Das sind die drei Kapitel für Klasse 3. Sie drehen sich ums Miteinander-Sprechen im Deutschunterricht. 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Wed, 30 Dec 2026 05:30:09 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0185/pin-1.jpg" type="image/jpeg" length="195947" />
       <media:content url="https://stiftolu.github.io/hefte/N0185/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Doppelte Mitlaute in Klasse 3: Sonne, Sommer und Mutter richtig schreiben</title>
+      <link>https://stiftolu.github.io/hefte/N0378/</link>
+      <description>Sonne, Sommer, Mutter: Warum steht hier ein doppelter Mitlaut? Drittklässler sprechen Zweisilber in Silben, hören den kurzen Selbstlaut und finden das Silbengelenk. Geübt werden ll, mm, nn, pp, rr und tt. 50 Seiten mit 3 Niveaus und Lösungen sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0378-pin1</guid>
+      <pubDate>Thu, 31 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0378/pin-1.jpg" type="image/jpeg" length="200288" />
+      <media:content url="https://stiftolu.github.io/hefte/N0378/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>

@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Förder- und Forderunterricht</description>
     <language>de-de</language>
     <item>
-      <title>Mathematik beim Bauen und Werken: Leisten messen, Rahmen, Schnittplan, Klasse 4</title>
-      <link>https://stiftolu.github.io/hefte/N0475/</link>
-      <description>Aus einer Leiste lassen sich wie viele Stücke sägen, und wie viel Rest bleibt? Schnittpläne gehören zu den Aufgaben rund um Bretter, Rahmen und Werkstücke. Außerdem werden Längen umgerechnet und der Umfang berechnet, auch mit fehlender Seite. Geliefert werden 50 Seiten mit 3 Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0475-pin1</guid>
-      <pubDate>Tue, 27 Oct 2026 05:30:02 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0475/pin-1.jpg" type="image/jpeg" length="190775" />
-      <media:content url="https://stiftolu.github.io/hefte/N0475/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Nikolaus in Europa: Sachtexte lesen und vergleichen in Klasse 4</title>
       <link>https://stiftolu.github.io/hefte/N0639/</link>
       <description>Wie wird der Nikolaus in anderen Ländern gefeiert? Viertklässler lesen Sachtexte zum Brauch in Europa, finden Informationen und vergleichen zwei Texte. Das Deutschheft hat 48 Seiten in drei Niveaus mit Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Tue, 29 Dec 2026 05:30:09 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0352/pin-1.jpg" type="image/jpeg" length="206525" />
       <media:content url="https://stiftolu.github.io/hefte/N0352/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Mathe Klasse 4 – Wiederholung zum Halbjahr mit großen Zahlen und Sachaufgaben</title>
+      <link>https://stiftolu.github.io/hefte/N0182/</link>
+      <description>Zahlen bis 1 Million lesen, schreiben und ordnen, schriftlich rechnen, Sachaufgaben lösen: Dieses Wiederholungsmaterial sammelt den Stoff des ersten Halbjahrs in Klasse 4. Zu jedem Teilbereich gehört ein kurzer Blitz-Check zur Selbsteinschätzung. Alle Aufgaben gibt es in 3 Niveaus, die Lösungen und eine Handreichung gehören dazu. 66 Seiten, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0182-pin1</guid>
+      <pubDate>Thu, 31 Dec 2026 05:30:06 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0182/pin-1.jpg" type="image/jpeg" length="187920" />
+      <media:content url="https://stiftolu.github.io/hefte/N0182/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
