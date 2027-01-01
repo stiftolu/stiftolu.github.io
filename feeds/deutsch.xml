@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Gut zuhören und miteinander sprechen – Deutsch Klasse 3 mit Gesprächsregeln</title>
-      <link>https://stiftolu.github.io/hefte/N0519/</link>
-      <description>Gesprächsregeln, aktiv zuhören und nachfragen, freundliche Rückmeldung geben: Das sind die drei Kapitel für Klasse 3. Sie drehen sich ums Miteinander-Sprechen im Deutschunterricht. 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0519-pin1</guid>
-      <pubDate>Thu, 26 Nov 2026 05:30:08 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0519/pin-1.jpg" type="image/jpeg" length="211225" />
-      <media:content url="https://stiftolu.github.io/hefte/N0519/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Sprachen um uns herum erkunden: Dialekt und Gebärdensprache in Klasse 3</title>
       <link>https://stiftolu.github.io/hefte/N0369/</link>
       <description>Im Klassenzimmer sprechen viele Kinder anders als in der Schule. Dieses Übungsheft für Klasse 3 ordnet regionale Wörter dem Standardwort zu, trennt Alltagssprache von Standardsprache und zeigt Herkunftssprachen sowie Gebärdensprache. 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Thu, 31 Dec 2026 05:30:06 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0378/pin-1.jpg" type="image/jpeg" length="200288" />
       <media:content url="https://stiftolu.github.io/hefte/N0378/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Singular und Plural in Klasse 4 – Nomen untersuchen, Mehrzahl bilden</title>
+      <link>https://stiftolu.github.io/hefte/N0405/</link>
+      <description>Bänke und Banken: Manche Nomen haben zwei Mehrzahlen. Kinder in Klasse 4 bilden die Mehrzahl, ordnen Pluralformen nach der Endung und lernen Nomen kennen, die es nur im Singular oder nur im Plural gibt. Zum Schluss setzen sie Sätze und kurze Texte in die Mehrzahl. Die 46 Seiten enthalten 3 Niveaus und Lösungen und sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0405-pin1</guid>
+      <pubDate>Fri, 01 Jan 2027 05:30:05 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0405/pin-1.jpg" type="image/jpeg" length="185858" />
+      <media:content url="https://stiftolu.github.io/hefte/N0405/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
