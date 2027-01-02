@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Sprachen um uns herum erkunden: Dialekt und Gebärdensprache in Klasse 3</title>
-      <link>https://stiftolu.github.io/hefte/N0369/</link>
-      <description>Im Klassenzimmer sprechen viele Kinder anders als in der Schule. Dieses Übungsheft für Klasse 3 ordnet regionale Wörter dem Standardwort zu, trennt Alltagssprache von Standardsprache und zeigt Herkunftssprachen sowie Gebärdensprache. 48 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0369-pin1</guid>
-      <pubDate>Fri, 27 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0369/pin-1.jpg" type="image/jpeg" length="203183" />
-      <media:content url="https://stiftolu.github.io/hefte/N0369/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Sätze lesen und passend malen: Auf dem Spielplatz in Klasse 1</title>
       <link>https://stiftolu.github.io/hefte/N0528/</link>
       <description>Rutscht, schaukelt, wippt, baut: Erstleser lesen kurze Sätze und malen genau das, was dort steht. In drei Kapiteln geht es um Wer tut was, um Spielgeräte und um ein eigenes Spielplatz-Bild. 50 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Fri, 01 Jan 2027 05:30:05 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0405/pin-1.jpg" type="image/jpeg" length="185858" />
       <media:content url="https://stiftolu.github.io/hefte/N0405/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Valentinstag Deutsch: Fragewörter und Freundschafts-Interview für Klasse 2</title>
+      <link>https://stiftolu.github.io/hefte/N0195/</link>
+      <description>Wer, was, wo, wann, wie und warum: Zum Valentinstag als Tag der Freundschaft üben Zweitklässler, das passende Fragewort zur Antwort zu finden. Sie machen aus Aussagen Fragen mit dem Verb vorn und führen kurze Interviews mit einem Freund oder einer Freundin. Insgesamt 48 Seiten samt Lösungen sind erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0195-pin1</guid>
+      <pubDate>Sat, 02 Jan 2027 05:30:08 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0195/pin-1.jpg" type="image/jpeg" length="236893" />
+      <media:content url="https://stiftolu.github.io/hefte/N0195/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
