@@ -6,15 +6,6 @@
     <description>Neue Übungshefte von Stiftolu: Deutsch Grundschule Rätsel und Rechtschreibung</description>
     <language>de-de</language>
     <item>
-      <title>Sätze lesen und passend malen: Auf dem Spielplatz in Klasse 1</title>
-      <link>https://stiftolu.github.io/hefte/N0528/</link>
-      <description>Rutscht, schaukelt, wippt, baut: Erstleser lesen kurze Sätze und malen genau das, was dort steht. In drei Kapiteln geht es um Wer tut was, um Spielgeräte und um ein eigenes Spielplatz-Bild. 50 Seiten mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
-      <guid isPermaLink="false">stiftolu-N0528-pin1</guid>
-      <pubDate>Sat, 28 Nov 2026 05:30:07 +0000</pubDate>
-      <enclosure url="https://stiftolu.github.io/hefte/N0528/pin-1.jpg" type="image/jpeg" length="156072" />
-      <media:content url="https://stiftolu.github.io/hefte/N0528/pin-1.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
       <title>Kinder-Ortsführer schreiben in Klasse 4 – Orte sachlich vorstellen und beschreiben</title>
       <link>https://stiftolu.github.io/hefte/N0531/</link>
       <description>Für wen schreiben wir, und was gehört in einen Ortsführer? Vier Kapitel führen von der Zielgruppe über sachliches Beschreiben und übersichtliche Listen für Zeiten und Preise bis zur neugierig machenden Überschrift. 64 Seiten für Klasse 4, mit 3 Niveaus, Lösungen und Handreichung, erhältlich auf eduki. #Werbung</description>
@@ -274,6 +265,15 @@
       <pubDate>Sat, 02 Jan 2027 05:30:08 +0000</pubDate>
       <enclosure url="https://stiftolu.github.io/hefte/N0195/pin-1.jpg" type="image/jpeg" length="236893" />
       <media:content url="https://stiftolu.github.io/hefte/N0195/pin-1.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Valentinstag Deutsch: Nomen mit -ung, -heit, -keit bilden, Klasse 3</title>
+      <link>https://stiftolu.github.io/hefte/N0198/</link>
+      <description>Einladung, Ehrlichkeit, Klugheit, Freundschaft: Zum Valentinstag als Tag der Freundschaft entstehen aus Verben, Adjektiven und Nomen neue Nomen mit Nachsilben. Lückenwörter, Wortarten bestimmen, Sätze umformen und ein eigenes ABC der Freundschaft machen die Kapitel abwechslungsreich. 48 Seiten mit 3 Niveaus und Lösungen, erhältlich auf eduki. #Werbung</description>
+      <guid isPermaLink="false">stiftolu-N0198-pin1</guid>
+      <pubDate>Sat, 02 Jan 2027 11:30:05 +0000</pubDate>
+      <enclosure url="https://stiftolu.github.io/hefte/N0198/pin-1.jpg" type="image/jpeg" length="236535" />
+      <media:content url="https://stiftolu.github.io/hefte/N0198/pin-1.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
